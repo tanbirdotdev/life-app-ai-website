@@ -1,635 +1,872 @@
 <!doctype html>
-<html class="no-js" lang="en">
-
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    
-    <!--====== Title ======-->
-    <title>Life App</title>
-    
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Life App – Gamified learning for students and teachers</title>
+  <meta name="description" content="Life App helps children learn through games, creative challenges and real-world projects while empowering teachers to make learning more engaging. Free on Google Play.">
+  <link rel="canonical" href="https://life-app.ai/">
+  <meta name="theme-color" content="#304FFE">
 
-    <!--====== Favicon Icon ======-->
-    <link rel="shortcut icon" href="assets/images/lifeapp-logo.png" type="image/png">
-        
-    <!--====== Animate CSS ======-->
-    <link rel="stylesheet" href="assets/css/animate.css">
-        
-    <!--====== lineicons CSS ======-->
-    <link rel="stylesheet" href="assets/css/lineicons.css">
-        
-    <!--====== Bootstrap CSS ======-->
-    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    
-    <!--====== Default CSS ======-->
-    <link rel="stylesheet" href="assets/css/default.css">
-    
-    <!--====== Style CSS ======-->
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Life App">
+  <meta property="og:title" content="Life App – Making learning fun, interactive and meaningful">
+  <meta property="og:description" content="A gamified learning platform for students and teachers: missions, quizzes, videos and real-world projects.">
+  <meta property="og:url" content="https://life-app.ai/">
+  <meta property="og:image" content="https://life-app.ai/images/brand/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Life App logo with mascots Gappu and Bobo">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="images/brand/favicon-48.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=Instrument+Serif:ital@1&family=Roboto:wght@400;500;700;900&display=swap">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/demo.css">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/app.css">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Life App",
+    "operatingSystem": "Android",
+    "applicationCategory": "EducationalApplication",
+    "url": "https://life-app.ai/",
+    "installUrl": "https://play.google.com/store/apps/details?id=com.life.lab",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+  }
+  </script>
 </head>
 
 <body>
-    <!--[if IE]>
-    <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
-  <![endif]-->
-    
-    <!--====== PRELOADER PART START ======-->
+  <!-- Icon sprite (stroke icons, Lucide-style) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+      <symbol id="i-play-store" viewBox="0 0 24 24"><path fill="currentColor" d="M4.6 2.3a1 1 0 0 0-.6.9v17.6a1 1 0 0 0 .6.9l9.8-9.7zm10.9 8.6 2.8-2.8L7 1.8zm0 2.2L7 22.2l11.3-6.3zm4.1-4.3-3 2.9 3 3 2.2-1.3c.9-.5.9-1.9 0-2.4z"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></symbol>
+      <symbol id="i-game" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="6"/><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/></symbol>
+      <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7zM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
+      <symbol id="i-coins" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="9" r="6"/><path d="M15.5 9.2a6 6 0 1 1-6.3 6.3"/></symbol>
+      <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 22c4 0 7-3 7-7 0-4-3-6-4-9-1 2-2 3-4 3 0-2-1-4-2-5 0 4-5 6-5 11 0 4 3 7 8 7z"/></symbol>
+      <symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></symbol>
+      <symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></symbol>
+      <symbol id="i-quiz" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+      <symbol id="i-clipboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-5"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3v18h18M7 16v-4M12 16V8M17 16v-7"/></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5zM6 12v5c3 2 9 2 12 0v-5"/></symbol>
+      <symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3M7 15h10"/></symbol>
+      <symbol id="i-maths" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h6M7 4v6M14 7h6M4 17h6M14 14l6 6M20 14l-6 6"/></symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V8H6a2 2 0 0 1 0-4h12v4M4 6v12a2 2 0 0 0 2 2h14v-4M18 12a2 2 0 0 0 0 4h4v-4z"/></symbol>
+      <symbol id="i-cpu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+      <symbol id="i-school" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M10 21v-5h4v5M12 10h.01"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 12 5a5.5 5.5 0 0 0-10 3.5c0 2.3 1.5 4 3 5.5l7 7z"/></symbol>
+      <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></symbol>
+      <symbol id="i-mail"viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    </defs>
+      <!-- filled icons used inside the app screen mock-ups (Material-style, matching the app) -->
+      <symbol id="a-fire" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z"/></symbol>
+      <symbol id="a-bell" viewBox="0 0 24 24" fill="currentColor"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></symbol>
+      <symbol id="a-home" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></symbol>
+      <symbol id="a-board" viewBox="0 0 24 24" fill="currentColor"><path d="M7.5 21H2V9h5.5v12zm7.25-18h-5.5v18h5.5V3zM22 11h-5.5v10H22V11z"/></symbol>
+      <symbol id="a-store" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 8.9 20.8 4.5C20.6 3.6 19.8 3 18.9 3H5.1c-.9 0-1.7.6-1.9 1.5L2.1 8.9c-.25 1 0 2 .6 2.9l.3.3V19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-6.9l.3-.3c.6-.8.85-1.9.6-2.9zM13 5h1.96l.54 4.37c.05.33-.04.66-.24.92-.18.22-.43.33-.74.33-.5 0-.95-.44-1.01-1.03L13 5zM6.44 9.86c-.12.73-.63 1.14-1.13 1.14-.3 0-.55-.12-.73-.33a1.1 1.1 0 0 1-.21-.93L5.1 5h1.97l-.63 4.86zM11 9.6c0 .74-.53 1.4-1.2 1.4-.31 0-.57-.12-.75-.33-.2-.24-.3-.55-.27-.86L9.33 5H11v4.6zm7.6 1.07c-.19.21-.44.33-.74.33-.5 0-1.02-.41-1.13-1.14L16.1 5h1.8l.73 4.74c.07.32 0 .66-.23.93z"/></symbol>
+      <symbol id="a-chev" viewBox="0 0 24 24" fill="currentColor"><path d="M9.29 6.71a1 1 0 0 0 0 1.41L13.17 12l-3.88 3.88a1 1 0 1 0 1.41 1.41l4.59-4.59a1 1 0 0 0 0-1.41L10.7 6.7a1 1 0 0 0-1.41.01z"/></symbol>
+      <symbol id="a-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></symbol>
+      <symbol id="a-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></symbol>
+      <symbol id="a-sparkle" viewBox="0 0 24 24" fill="currentColor"><path d="M19 9l1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"/></symbol>
+      <symbol id="a-timer" viewBox="0 0 24 24" fill="currentColor"><path d="M15 1H9v2h6V1zm-4 13h2V8h-2v6zm8.03-6.61 1.42-1.42c-.43-.51-.9-.99-1.41-1.41l-1.42 1.42A8.96 8.96 0 0 0 12 4a9 9 0 1 0 9 9c0-2.12-.74-4.07-1.97-5.61zM12 20a7 7 0 1 1 0-14 7 7 0 0 1 0 14z"/></symbol>
+      <symbol id="a-out" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></symbol>
+      <symbol id="a-trophy" viewBox="0 0 24 24" fill="currentColor"><path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94A5.01 5.01 0 0 0 11 15.9V19H7v2h10v-2h-4v-3.1a5.01 5.01 0 0 0 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-2 2.82V7h2v1z"/></symbol>
+      <symbol id="a-coin" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 4 2 6.5v11C2 20 6.5 22 12 22s10-2 10-4.5v-11C22 4 17.5 2 12 2zm0 2c4.7 0 8 1.6 8 2.5S16.7 9 12 9 4 7.4 4 6.5 7.3 4 12 4z"/></symbol>
+      <symbol id="a-game" viewBox="0 0 24 24" fill="currentColor"><path d="M21.58 16.09l-1.09-7.66A3.996 3.996 0 0 0 16.53 5H7.47C5.48 5 3.79 6.46 3.51 8.43l-1.09 7.66A2.545 2.545 0 0 0 4.94 19c.68 0 1.32-.27 1.8-.75L9 16h6l2.25 2.25c.48.48 1.13.75 1.8.75 1.56 0 2.75-1.37 2.53-2.91zM11 11H9v2H8v-2H6v-1h2V8h1v2h2v1zm4-1c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm2 3c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/></symbol>
+      <symbol id="a-check" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></symbol>
+      <symbol id="a-close" viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></symbol>
+      <symbol id="a-back" viewBox="0 0 24 24" fill="currentColor"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></symbol>
+      <symbol id="a-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.8a9.9 9.9 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zm8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z"/></symbol>
+  </svg>
 
-    <div class="preloader">
-        <div class="loader">
-            <div class="ytp-spinner">
-                <div class="ytp-spinner-container">
-                    <div class="ytp-spinner-rotator">
-                        <div class="ytp-spinner-left">
-                            <div class="ytp-spinner-circle"></div>
-                        </div>
-                        <div class="ytp-spinner-right">
-                            <div class="ytp-spinner-circle"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Life App home">
+        <img src="images/brand/lifeapp-logo.webp" width="44" height="43" alt="">
+        Life App
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="visually-hidden">Menu</span>
+        <svg class="icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="#top">Home</a></li>
+          <li><a class="nav__link" href="#about">About Us</a></li>
+          <li><a class="nav__link" href="#what-is-life-app">Life App</a></li>
+          <li><a class="nav__link" href="#features">Features</a></li>
+          <li><a class="nav__link" href="#impact">Our Impact</a></li>
+          <li><a class="nav__link" href="#for-schools">For Schools</a></li>
+          <li><a class="nav__link" href="#for-donors">For Donors</a></li>
+        </ul>
+        <a class="btn btn--primary nav__download" href="https://play.google.com/store/apps/details?id=com.life.lab" rel="noopener">Download App</a>
+      </nav>
+
+      <a class="btn btn--primary btn--sm site-header__cta" href="https://play.google.com/store/apps/details?id=com.life.lab" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-play-store"/></svg>
+        Download App
+      </a>
     </div>
+  </header>
 
-    <!--====== PRELOADER PART ENDS ======-->
-    
-    <!--====== HEADER PART START ======-->
+  <main id="main">
 
-    <header class="header-area">
-        <div class="navbar-area">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-12">
-                        <nav class="navbar navbar-expand-lg">
-                            <a class="navbar-brand" href="index.html">
-                                <img src="assets/images/lifeapp-logo.png" height="50" width="50" alt="Logo">
-                                 <!-- Life App -->
-                            </a>
-                            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                                <span class="toggler-icon"></span>
-                                <span class="toggler-icon"></span>
-                                <span class="toggler-icon"></span>
-                            </button>
+    <!-- ===== A. Hero ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Play • Learn • Earn</p>
+          <h1 id="hero-title">Making Learning <img class="h-pill" src="images/illustrations/gappu-3d.webp" width="420" height="456" alt=""> <em>Fun,</em> Interactive <img class="h-pill" src="images/illustrations/bobo-3d.webp" width="420" height="456" alt=""> and Meaningful.</h1>
+          <p class="hero__lead">Life App helps children learn through games, creative challenges and real-world projects while empowering teachers to make learning more engaging.</p>
 
-                            <div class="collapse navbar-collapse sub-menu-bar" id="navbarSupportedContent">
-                                <ul id="nav" class="navbar-nav ml-auto">
-                                    <li class="nav-item active">
-                                        <a class="page-scroll" href="#home">Home</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="page-scroll" href="#about">About</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="page-scroll" href="#problem">Problem</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="page-scroll" href="#solution">Solution</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="page-scroll" href="#team">Team</a>
-                                    </li>
-                                    </li>
-                                </ul>
-                            </div> <!-- navbar collapse -->
-                        </nav> <!-- navbar -->
-                    </div>
-                </div> <!-- row -->
-            </div> <!-- container -->
-        </div> <!-- navbar area -->
+          <div class="hero__actions">
+            <a class="btn btn--primary store-btn" href="https://play.google.com/store/apps/details?id=com.life.lab" rel="noopener">
+              <svg aria-hidden="true"><use href="#i-play-store"/></svg>
+              <span><small>Free on</small>Google Play</span>
+            </a>
+            <a class="btn btn--outline" href="#explore">Explore Life App</a>
+          </div>
+          <p class="hero__secondary">
+            <a class="link-arrow" href="#for-schools">Bring Life App to your school or organisation <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </p>
 
-        <div id="home" class="header-hero bg_cover d-lg-flex align-items-center">
-            
-            <div class="shape shape-1"></div>
-            <div class="shape shape-2"></div>
-            <div class="shape shape-3"></div>
-            <div class="shape shape-4"></div>
-            <div class="shape shape-5"></div>
-            <div class="shape shape-6"></div>
-            
-            <div class="container">
-                <div class="row align-items-center justify-content-center justify-content-lg-between">
-                    <div class="col-lg-6 col-md-10">
-                        <div class="header-hero-content">
-                            <h3 class="header-title wow fadeInLeftBig" data-wow-duration="1.3s" data-wow-delay="0.2s"><span>Life App</span> </h3>
-                            <p class="text wow fadeInLeftBig" data-wow-duration="1.3s" data-wow-delay="0.6s">A gamified digital platform for children, teachers, and mentors, aimed at improving learning outcomes of Students in STEM, SEL, Digital, Financial & AI domains</p>
-                            <ul class="d-flex">
-                                <li><a href="https://play.google.com/store/apps/details?id=com.life.lab&pcampaignid=web_share" rel="nofollow" class="main-btn wow fadeInLeftBig" data-wow-duration="1.3s" data-wow-delay="0.8s"><img src="assets/images/play-store.png" alt="store"></a></li>
-                                <li><a href="https://play.google.com/store/apps/details?id=com.life.lab&pcampaignid=web_share" rel="nofollow" class="main-btn wow fadeInLeftBig" data-wow-duration="1.3s" data-wow-delay="0.8s"><img src="assets/images/app-store.png" alt="store"></a></li>
-                            </ul>
-                        </div> <!-- header hero content -->
-                        <div class="counter-up mt-45">
-                            <div class="single-counter wow fadeInUp" data-wow-delay=".2s">
-                              <!-- <span id="secondo" class="countup" cup-end="120"> </span> -->
-                              <h3>100 K+</h3>
-                              <span>Downloads</span>
-                            </div>
-                            <div class="single-counter wow fadeInUp" data-wow-delay=".3s">
-                              <!-- <span id="secondo" class="countup" cup-end="35"> </span> -->
-                              <h3>68 K+</h3>
-                              <span>Users</span>
-                            </div>
-                            <div class="single-counter wow fadeInUp" data-wow-delay=".4s">
-                              <!-- <span id="secondo" class="countup" cup-end="7" cup-append="K">
-                              </span> -->
-                              <h3>300 +</h3>
-                              <span>Reviews</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 col-sm-6 col-10 mt-70">
-                        <div class="header-image">
-                            <img src="assets/images/lifeappHomepage.jpg" style="border: 1px black solid; border-radius: 30px;" alt="app" class="image wow fadeInRightBig" data-wow-duration="1.3s" data-wow-delay="0.5s">
-                            <div class="image-shape wow fadeInRightBig" data-wow-duration="1.3s" data-wow-delay="0.8s">
-                                <img src="assets/images/image-shape.svg" alt="shape">
-                            </div>
-                        </div> <!-- header image -->
-                    </div>
-                </div> <!-- row -->
-            </div> <!-- container -->
-            <div class="header-shape-1"></div> <!-- header shape -->
-            <div class="header-shape-2">
-                <img src="assets/images/header-shape-2.svg" alt="shape">
-            </div> <!-- header shape -->
-        </div> <!-- header hero -->
-    </header>
-
-    <!--====== HEADER PART ENDS ======-->
-    
-    <!--====== ABOUT PART START ======-->
-    
-    <section id="about" class="services-area pt-70 pb-120">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <div class="about-content mt-50 wow fadeInRightBig" data-wow-duration="1.3s" data-wow-delay="0.5s">
-                        <div class="section-title">
-                            <h3 class="title">Vision</h3>
-                            <p class="text">Enabling targeted, relevant, and trust-driven school transformation through data driven donor partnerships</p>
-                        </div> <!-- section title -->
-                        
-                    </div> <!-- about content -->
-                </div>
-                <div class="col-lg-6">
-                    <div class="about-content mt-50 wow fadeInRightBig" data-wow-duration="1.3s" data-wow-delay="0.5s">
-                        <div class="section-title">
-                            <h3 class="title" style="text-align: right;">Mission</h3>
-                            <p class="text">To reach 3 Lakh+ Students, train 2000+ Teachers and partner with 500+ Govt. Schools across India by the end of 2025</p>
-                        </div> <!-- section title -->
-                        
-                    </div> <!-- about content -->
-                </div>
-            </div> <!-- row -->
-            <hr class="mt-45">
-            <div class="row justify-content-center">
-                <div class="col-lg-7">
-                    <div class="section-title text-center mt-50 pb-25">
-                        <h3 class="title">Alignment with Sustainable Development Goals</h3>
-                    </div> <!-- section title -->
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-1 col-sm-6"></div>
-                <div class="col-lg-2 col-sm-6" style="height: 70px;">
-                    <div class="single-services services-color-1 text-center mt-30 wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <div class="services-icon d-flex align-items-center justify-content-center">
-                            <!-- <i class="lni lni-book"></i> -->
-                            <i class="fa fa-book"></i>
-                        </div>
-                        <div class="services-content" style="margin-top: 20px;">
-                            <h4 class="services-title"><a href="#">SDG 4</a></h4>
-                            <h5 class="text">Quality Education</h5>
-                        </div>
-                    </div> <!-- single services -->
-                </div>
-                <div class="col-lg-2 col-sm-6">
-                    <div class="single-services services-color-2 text-center mt-30 wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <div class="services-icon d-flex align-items-center justify-content-center">
-                            <i class="fa fa-line-chart"></i>
-                        </div>
-                        <div class="services-content" style="margin-top: 20px;">
-                            <h4 class="services-title"><a href="#">SDG 8</a></h4>
-                            <h5 class="text">Decent Work and Economic Growth</h5>
-                        </div>
-                    </div> <!-- single services -->
-                </div>
-                <div class="col-lg-2 col-sm-6">
-                    <div class="single-services services-color-3 text-center mt-30 wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <div class="services-icon d-flex align-items-center justify-content-center">
-                            <i class="fa fa-industry"></i>
-                        </div>
-                        <div class="services-content" style="margin-top: 20px;">
-                            <h4 class="services-title"><a href="#">SDG 9</a></h4>
-                            <h5 class="text">Industry, Innovation and Infrastructure</h5>
-                        </div>
-                    </div> <!-- single services -->
-                </div>
-                <div class="col-lg-2 col-sm-6">
-                    <div class="single-services services-color-4 text-center mt-30 wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <div class="services-icon d-flex align-items-center justify-content-center">
-                            <!-- <i class="fa fa-handshake-o"></i> -->
-                            <img src="assets/images/inqual-icon.png" height="50" width="50">
-                        </div>
-                        <div class="services-content" style="margin-top: 20px;">
-                            <h4 class="services-title"><a href="#">SDG 10</a></h4>
-                            <h5 class="text">Reduced Inequalities</h5>
-                        </div>
-                    </div> 
-                    <div class="col-lg-1 col-sm-6"></div>
-                    <!-- single services -->
-                </div>
-                <div class="col-lg-2 col-sm-6">
-                    <div class="single-services services-color-1 text-center mt-30 wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <div class="services-icon d-flex align-items-center justify-content-center">
-                            <i class="fa fa-handshake-o"></i>
-                        </div>
-                        <div class="services-content" style="margin-top: 20px;">
-                            <h4 class="services-title"><a href="#">SDG 17</a></h4>
-                            <h5 class="text">Partnerships for the Goals</h5>
-                        </div>
-                    </div> <!-- single services -->
-                </div>
-            </div>
-        </div> <!-- container -->
-    </section>
-    
-    <!--====== ABOUT PART ENDS ======-->
-
-
-    <!--====== SERVICES PART START ======-->
-    
-    <section id="problem" class="about-area pt-110 pb-120">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-7">
-                    <div class="section-title text-center pb-25">
-                        <h3 class="title">The problem Life App is trying to solve</h3>
-                        <h5 class="text">Education Disparity among Low-Income Community Children</h5>
-                    </div> <!-- section title -->
-                </div>
-            </div> <!-- row -->
-            <div class="row">
-                <div class="col-lg-3 col-sm-6">
-                    <div class="single-services services-color-1 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <div class="services-content">
-                            <!-- <h4 class="services-title"><a href="#">Clean Design</a></h4>
-                            <p class="text">Lorem ipsum dolor sitam etco snsetetur sadipscing elitr sed diam nonumy.</p> -->
-                            <img src="assets/images/need-1.png" height="250" width="400" alt="shape">
-                        </div>
-                    </div> <!-- single services -->
-                </div>
-                <div class="col-lg-3 col-sm-6">
-                    <div class="single-services services-color-1 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <div class="services-content">
-                            <!-- <h4 class="services-title"><a href="#">Clean Design</a></h4>
-                            <p class="text">Lorem ipsum dolor sitam etco snsetetur sadipscing elitr sed diam nonumy.</p> -->
-                            <img src="assets/images/need-2.png" height="250" width="400" alt="shape">
-                        </div>
-                    </div> <!-- single services -->
-                </div>
-            <!-- </div>
-            <div class="row mt-45"> -->
-                <div class="col-lg-3 col-sm-6">
-                    <div class="single-services services-color-1 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <div class="services-content">
-                            <!-- <h4 class="services-title"><a href="#">Clean Design</a></h4>
-                            <p class="text">Lorem ipsum dolor sitam etco snsetetur sadipscing elitr sed diam nonumy.</p> -->
-                            <img src="assets/images/need-3.png" height="250" width="400" alt="shape">
-                        </div>
-                    </div> <!-- single services -->
-                </div>
-                <div class="col-lg-3 col-sm-6">
-                    <div class="single-services services-color-1 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <div class="services-content">
-                            <!-- <h4 class="services-title"><a href="#">Clean Design</a></h4>
-                            <p class="text">Lorem ipsum dolor sitam etco snsetetur sadipscing elitr sed diam nonumy.</p> -->
-                            <img src="assets/images/need-4.png" height="250" width="400" alt="shape">
-                        </div>
-                    </div> <!-- single services -->
-                </div>
-            </div> <!-- row -->
-        </div> <!-- container -->
-    </section>
-    
-    <!--====== SERVICES PART ENDS ======-->
-    
-    
-    <!--====== DOWNLOAD PART START ======-->
-    
-    <section id="solution" class="download-area pt-70 pb-40">
-        <div class="container">
-            <div class="row justify-content-center align-items-center">
-                <div class="col-lg-6 col-md-9">
-                    <div class="download-image mt-50 wow fadeInRightBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <!-- <img class="image" src="assets/images/download-app.png" alt="download"> -->
-                        <img src="assets/images/lifeappHomepage.jpg" style="border: 1px black solid; border-radius: 30px;" alt="app" class="image wow fadeInRightBig" data-wow-duration="1.3s" data-wow-delay="0.5s">
-                        <div class="download-shape-1"></div>
-                        <div class="download-shape-2">
-                            <img class="svg" src="assets/images/download-shape.svg" alt="shape">
-                        </div>
-                    </div> <!-- download image -->
-                </div>
-                <div class="col-lg-6">
-                    <div class="download-content mt-45 wow fadeInLeftBig" data-wow-duration="1.3s" data-wow-delay="0.5s">
-                        <h3 class="download-title">How Life App Solving the Problem</h3>
-                        <!-- <p class="text">Alii nusquam cu duo, vim eu consulatu percipitur, meis doorcomprehen sam at vis. Vel ut dignissim signiferumq Alii nusquam cuduo, vim eusde consulatu percipitur, meis dolor comprehensam at vij. Alii nusquam cu duo, vim eu consulatu percipitur, meis doorcomprehen sam at vis. Vel ut dignissim signiferumq nusquam.</p> -->
-                        <div class="row mt-60">
-                            <div class="col-lg-6 col-sm-6">
-                                <div class="single-services services-color-1 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                                    <div class="services-content">
-                                        <!-- <h4 class="services-title"><a href="#">Clean Design</a></h4> -->
-                                        <p class="text"> Gamified Learning of STEM, SEL and 21st Century skills for children through interactive challenges including DYI activities</p>
-                                        <!-- <img src="assets/images/need-1.png" height="250" width="400" alt="shape"> -->
-                                    </div>
-                                </div> <!-- single services -->
-                            </div>
-                            <div class="col-lg-6 col-sm-6 mt-45">
-                                <div class="single-services services-color-1 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                                    <div class="services-content">
-                                        <!-- <h4 class="services-title"><a href="#">Clean Design</a></h4> -->
-                                        <p class="text">AI-powered NEP-aligned project based learning resources and tools for teachers</p>
-                                        <!-- <img src="assets/images/need-1.png" height="250" width="400" alt="shape"> -->
-                                    </div>
-                                </div> <!-- single services -->
-                            </div>
-                            <div class="col-lg-6 col-sm-6 mt-45">
-                                <div class="single-services services-color-1 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                                    <div class="services-content">
-                                        <!-- <h4 class="services-title"><a href="#">Clean Design</a></h4> -->
-                                        <p class="text">Mentor Connect for career & SEL awareness</p>
-                                        <!-- <img src="assets/images/need-1.png" height="250" width="400" alt="shape"> -->
-                                    </div>
-                                </div> <!-- single services -->
-                            </div>
-                            <div class="col-lg-6 col-sm-6 mt-45">
-                                <div class="single-services services-color-1 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                                    <div class="services-content">
-                                        <!-- <h4 class="services-title"><a href="#">Clean Design</a></h4> -->
-                                        <p class="text">Usage data drives school rating and donor engagement</p>
-                                        <!-- <img src="assets/images/need-1.png" height="250" width="400" alt="shape"> -->
-                                    </div>
-                                </div> <!-- single services -->
-                            </div>
-                        </div>
-                        
-                        <!-- <ul>
-                            <li><a class="app-store" href="#"><img src="assets/images/app-store.png" alt="store"></a></li>
-                            <li><a class="play-store" href="#"><img src="assets/images/play-store.png" alt="store"></a></li>
-                        </ul> -->
-                    </div> <!-- download image -->
-                </div>
-            </div> <!-- row -->
-        </div> <!-- container -->
-    </section>
-    
-    <!--====== DOWNLOAD PART ENDS ======-->
-
-    <!--====== TEAM PART STARTS ======-->
-    <section id="team" class="about-area pt-110 pb-120">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-7">
-                    <div class="section-title text-center pb-25">
-                        <h3 class="title">Core team</h3>
-                        <!-- <h5 class="text">Looking after all the major areas in Strategy, Engineering and R&D</h5> -->
-                    </div> <!-- section title -->
-                </div>
-            </div> <!-- row -->
-            <div class="row">
-                <div class="col-lg-3 col-sm-6">
-                    <div class="single-services services-color-1 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <div class="services-content">
-                            <img src="assets/images/nilangshu-new-200.png" height="150" width="150" alt="shape" style="border-radius: 50%;">
-                            <br>
-                            <h4 class="services-title mt-10"><a href="#">Nilangshu</a></h4>
-                            <a href="https://www.linkedin.com/in/nilangshu-chattopadhyay/" target="_blank"><img class="svg" src="assets/images/linkedin_logo.png" height="20" width="20"></a>
-                            <p class="text">Looking after overall functions - strategy, technology, partnerships and fund-raising at Life App</p>
-                        </div>
-                    </div> <!-- single services -->
-                </div>
-                <div class="col-lg-3 col-sm-6">
-                    <div class="single-services services-color-1 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <div class="services-content">
-                            <img src="assets/images/vijay-new-200.png" height="150" width="150" alt="shape" style="border-radius: 50%;">
-                            <br>
-                            <h4 class="services-title mt-10"><a href="#">Vijay</a></h4>
-                            <a href="https://www.linkedin.com/in/vijay-kumarm/" target="_blank"><img class="svg" src="assets/images/linkedin_logo.png" height="20" width="20"></a>
-                            <p class="text">Looking after research, content, MnE and operation at Life App</p>
-                        </div>
-                    </div> <!-- single services -->
-                </div>
-                <div class="col-lg-3 col-sm-6">
-                    <div class="single-services services-color-1 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <div class="services-content">
-                            <img src="assets/images/reep-new-200.png" height="150" width="150" alt="shape" style="border-radius: 50%;">
-                            <br>
-                            <h4 class="services-title mt-10"><a href="#">Reep</a></h4>
-                            <a href="#" target="_blank"><img class="svg" src="assets/images/linkedin_logo.png" height="20" width="20"></a>
-                            <p class="text">AI/ML expert at Life App</p>
-                        </div>
-                    </div> <!-- single services -->
-                </div>
-                <div class="col-lg-3 col-sm-6">
-                    <div class="single-services services-color-1 text-center wow fadeInUpBig" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                        <div class="services-content mt-10">
-                            <img src="assets/images/omkar-new-200.png" height="150" width="150" alt="shape" style="border-radius: 50%;">
-                            <br>
-                            <h4 class="services-title"><a href="#">Omkar</a></h4>
-                            <a href="https://www.linkedin.com/in/omkarchoudhury/" target="_blank"><img class="svg" src="assets/images/linkedin_logo.png" height="20" width="20"></a>
-                            <p class="text">Leading the tech development at Life App</p>
-                        </div>
-                    </div> <!-- single services -->
-                </div>
-            <!-- </div>
-            <div class="row mt-45"> -->
-               
-            </div> <!-- row -->
-        </div> <!-- container -->
-    </section>
-    <!--====== TEAM PART ENDS ======-->
-    
-    <!--====== PART START ======-->
-    
-    <footer id="footer" class="footer-area">
-        
-        <div class="footer-shape shape-1"></div>
-        <div class="footer-shape shape-2"></div>
-        <div class="footer-shape shape-3"></div>
-        <div class="footer-shape shape-4"></div>
-        <div class="footer-shape shape-5"></div>
-        <div class="footer-shape shape-6"></div>
-        <div class="footer-shape shape-7"></div>
-        <div class="footer-shape shape-8">
-            <img class="svg" src="assets/images/footer-shape.svg" alt="Shape">
+          <!-- Figures as shown on the current live site (verify before launch) -->
+          <dl class="stats">
+            <div><dt>Downloads</dt><dd>100K+</dd></div>
+            <div><dt>Users</dt><dd>140K+</dd></div>
+            <div><dt>Reviews</dt><dd>300+</dd></div>
+            <div><dt>Play Store rating</dt><dd>4<span class="stats__star" aria-hidden="true">★</span></dd></div>
+          </dl>
         </div>
-        
-        <div class="footer-widget pt-30 pb-80">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-2 col-md-6">
-                        <div class="footer-about mt-50 wow fadeIn" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                            <a class="logo" href="#" >
-                                <img src="assets/images/lifeapp-logo.png" height="100" width="100" alt="Logo">
-                            </a>
-                            <!-- <p class="text">LIFE APP gamifies STEM and 21st Century learning for children and equips teachers to implement NEP-aligned project-based learning. Usage data drives school ratings, enabling targeted donor support. Rating certificates ensure donor confidence, maximize impact per dollar invested, and match schools' real needs with support—creating a transparent, high-return education ecosystem.                            </p> -->
-                            <!-- <ul class="social">
-                                <li><a href="#"><i class="lni lni-facebook"></i></a></li>
-                                <li><a href="#"><i class="lni lni-twitter"></i></a></li>
-                                <li><a href="#"><i class="lni lni-instagram"></i></a></li>
-                                <li><a href="#"><i class="lni lni-linkedin"></i></a></li>
-                            </ul> -->
-                        </div> <!-- footer about -->
-                    </div> 
-                    <div class="col-lg-5 col-md-6">
-                        <div class="footer-about mt-50 wow fadeIn" data-wow-duration="1.3s" data-wow-delay="0.2s">
-                            
-                            <p class="text">LIFE APP gamifies STEM and 21st Century learning for children and equips teachers to implement NEP-aligned project-based learning. Usage data drives school ratings, enabling targeted donor support. Rating certificates ensure donor confidence, maximize impact per dollar invested, and match schools' real needs with support—creating a transparent, high-return education ecosystem.                            </p>
-                            <!-- <ul class="social">
-                                <li><a href="#"><i class="lni lni-facebook"></i></a></li>
-                                <li><a href="#"><i class="lni lni-twitter"></i></a></li>
-                                <li><a href="#"><i class="lni lni-instagram"></i></a></li>
-                                <li><a href="#"><i class="lni lni-linkedin"></i></a></li>
-                            </ul> -->
-                        </div> <!-- footer about -->
-                    </div> 
-                    <div class="col-lg-2 col-md-2">
-                        <div class="footer-link d-flex flex-wrap">
-                            <!-- <div class="footer-link-wrapper mt-45 wow fadeIn" data-wow-duration="1.3s" data-wow-delay="0.4s">
-                                <div class="footer-title">
-                                    <h4 class="title">Quick Links</h4>
-                                </div>
-                                <ul class="link">
-                                    <li><a class="" href="#">Home</a></li>
-                                    <li><a class="" href="#">Features</a></li>
-                                    <li><a class="" href="#">Testimonial</a></li>
-                                    <li><a class="" href="#">Pricing</a></li>
-                                    <li><a class="" href="#">Contact</a></li>
-                                </ul>
-                            </div>  -->
-                            <!-- footer link wrapper -->
-                            
-                            <!-- <div class="footer-link-wrapper mt-45 wow fadeIn" data-wow-duration="1.3s" data-wow-delay="0.6s">
-                                <div class="footer-title">
-                                    <h4 class="title">Support</h4>
-                                </div>
-                                <ul class="link">
-                                    <li><a class="" href="#">FAQ</a></li>
-                                    <li><a class="" href="#">Privacy Policy</a></li>
-                                    <li><a class="" href="#">Terms Of Use</a></li>
-                                    <li><a class="" href="#">Legal</a></li>
-                                    <li><a class="" href="#">Site Map</a></li>
-                                </ul>
-                            </div>  -->
-                            <!-- footer link wrapper -->
-                        </div> <!-- footer link -->
-                    </div>
-                    <div class="col-lg-3 col-md-6">
-                        <div class="footer-contact mt-45 wow fadeIn" data-wow-duration="1.3s" data-wow-delay="0.8s">
-                            <div class="footer-title">
-                                <h4 class="title">Contact Us</h4>
-                            </div>
-                            <ul class="contact-list">
-                                
-                                <li>
-                                    <div class="contact-info d-flex">
-                                        <div class="info-content media-body">
-                                            <p class="text"><a href="#"><i class="lni lni-envelope"></i> info@life-app.ai</a></p>
-                                        </div>
-                                    </div> <!-- contact info -->
-                                </li>
-                                <li>
-                                    <div class="contact-info d-flex">
-                                        <div class="info-content media-body">
-                                            <p class="text"><a href="#"><i class="lni lni-world"></i> www.life-app.ai</a></p>
-                                        </div>
-                                    </div> <!-- contact info -->
-                                </li>
-                                <li>
-                                    <div class="contact-info d-flex">
-                                        <div class="info-content media-body">
-                                            <p class="text"><i class="lni lni-map"></i> Kothrud, Pune, Maharashtra, India</p>
-                                        </div>
-                                    </div> <!-- contact info -->
-                                </li>
-                            </ul> <!-- contact list -->
-                        </div> <!-- footer contact -->
-                    </div>
-                </div> <!-- row -->
-            </div> <!-- container -->
-        </div> <!-- footer widget -->
-        
-        <div class="footer-copyright">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-12">
-                        <div class="copyright d-sm-flex justify-content-between">
-                            <div class="copyright-text text-center">
-                                <p class="text">&copy; 2023-2025 <a rel="nofollow" href="https://life-app.ai/">Life App Ai</a> | All rights reserved</p>
-                            </div> <!-- copyright text -->
-<!--                             
-                            <div class="copyright-privacy text-center">
-                                <a href="#">Report Issues</a>
-                            </div>  -->
-                            <!-- copyright privacy -->
-                        </div> <!-- copyright -->
-                    </div>
-                </div> <!-- row -->
-            </div> <!-- container -->
-        </div> <!-- footer copyright -->
-    </footer>
-    
-    <!--====== PART ENDS ======-->
-    
-    <!--====== BACK TOP TOP PART START ======-->
 
-    <a href="#" class="back-to-top"><i class="lni lni-chevron-up"></i></a>
-
-    <!--====== BACK TOP TOP PART ENDS ======-->
-    
-    <!--====== PART START ======-->
-    
-<!--
-    <section class="">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-"></div> 
+        <div class="hero__visual">
+          <div class="hero__disc" aria-hidden="true"></div>
+          <div class="phone">
+            <div class="phone__screen phone__screen--live">
+              <!-- Rebuilt from the Flutter v2 student home screen (student_homescreen_mobile.dart) with sample data -->
+              <div class="app app--home" role="img" aria-label="Life App student home screen, shown with sample data: coins and rank, Quiz of the Day, a 7-day streak and subjects to explore">
+                <header class="app-head">
+                  <img class="app-head__avatar" src="images/app/avatar.webp" width="96" height="96" alt="">
+                  <div><p>Hi, <b>Aarav</b></p><p>Good Morning</p></div>
+                  <span class="app-head__bell"><svg><use href="#a-bell"/></svg><span>3</span></span>
+                </header>
+                <div class="app-scroll">
+                  <div class="app-stats">
+                    <span class="app-chip"><svg class="c-coin"><use href="#a-coin"/></svg><b>1250</b><small>Coins</small><svg class="c-chev"><use href="#a-chev"/></svg></span>
+                    <span class="app-chip"><svg class="c-trophy"><use href="#a-trophy"/></svg><b>#4</b><small>Rank</small><svg class="c-chev"><use href="#a-chev"/></svg></span>
+                  </div>
+                  <div class="qotd">
+                    <div class="qotd__pills"><span class="qotd__tag"><svg><use href="#a-sparkle"/></svg>QUIZ OF THE DAY</span><span class="qotd__time"><svg><use href="#a-timer"/></svg>Ends in&nbsp; 05:42:10</span></div>
+                    <div class="qotd__main">
+                      <div><p class="qotd__meta">For all students · Dec 17</p><p class="qotd__title">Light and Shadows</p><p class="qotd__desc">How much do you know about how shadows form?</p></div>
+                      <span class="qotd__q">?</span>
+                    </div>
+                    <div class="qotd__chips"><span>5 questions</span><span>~3 min</span><span class="gold">+20 coins</span></div>
+                    <div class="qotd__foot"><span class="qotd__dots"><i></i><i></i><i></i></span><small>1,234 students<br>played today</small><span class="qotd__play">Play now<svg><use href="#a-play"/></svg></span></div>
+                  </div>
+                  <div class="streak">
+                    <div class="streak__info">
+                      <p class="streak__count"><svg><use href="#a-fire"/></svg><b>7</b>/30 Days completed</p>
+                      <p class="streak__msg">Complete today’s activity to keep your streak</p>
+                      <p class="streak__row"><svg class="c-coin"><use href="#a-coin"/></svg> 50 Bonus coin reward</p>
+                      <p class="streak__row"><svg class="c-best"><use href="#a-trophy"/></svg> 12 days best streak</p>
+                      <p class="streak__state">Today’s activity is <b>pending</b></p>
+                    </div>
+                    <div class="streak__grid"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="today"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  </div>
+                  <div class="app-card">
+                    <p class="app-card__title">EXPLORE SUBJECTS</p>
+                    <div class="subjects"><span><b>Science</b><img src="images/app/subject-science.svg" alt=""></span><span><b>Maths</b><img src="images/app/subject-maths.svg" alt=""></span><span><b>Finance</b><img src="images/app/subject-finance.svg" alt=""></span></div>
+                  </div>
+                  <div class="app-card">
+                    <p class="app-card__title">EXPLORE CHALLENGES</p>
+                    <div class="challenges"><span><img src="images/app/vision.webp" alt=""><b>Vision</b><small>Watch, learn and answer</small></span><span><img src="images/app/mission.webp" alt=""><b>Mission</b><small>Learn by doing</small></span><span><img src="images/app/quiz.webp" alt=""><b>Quiz</b><small>Test what you know</small></span></div>
+                  </div>
+                  <div class="lb-card"><p><b>Leaderboard</b><i>See where you rank among students in your class, school and across Life App</i></p><span class="lb-card__cta"><svg><use href="#a-trophy"/></svg>View rankings</span><img src="images/app/trophy.webp" alt=""></div>
+                </div>
+                <span class="app-fab"><svg><use href="#a-game"/></svg></span>
+                <nav class="app-nav"><span class="is-active"><svg><use href="#a-home"/></svg>Home</span><span><svg><use href="#a-board"/></svg></span><span><svg><use href="#a-store"/></svg></span></nav>
+              </div>
             </div>
+          </div>
+          <div class="qr-card qr-card--hero">
+            <img src="images/brand/qr-google-play.svg" width="360" height="360" alt="QR code linking to Life App on Google Play">
+            <p><strong>Scan to download</strong>Free on Google Play</p>
+          </div>
+          <img class="hero__mascot hero__mascot--bobo" src="images/illustrations/bobo-welcoming.webp" width="420" height="617" alt="">
+          <img class="hero__mascot hero__mascot--gappu" src="images/illustrations/gappu-waving.webp" width="420" height="625" alt="">
         </div>
+      </div>
     </section>
--->
-    
-    <!--====== PART ENDS ======-->
-    
 
+    <div class="marquee" aria-hidden="true"><div class="marquee__track"><span>Missions</span><span>Vision videos</span><span>Quiz of the Day</span><span>Reward coins</span><span>Daily streaks</span><span>Gabo Run</span><span>Leaderboards</span><span>Project-based learning</span><span>Teacher training</span><span>Missions</span><span>Vision videos</span><span>Quiz of the Day</span><span>Reward coins</span><span>Daily streaks</span><span>Gabo Run</span><span>Leaderboards</span><span>Project-based learning</span><span>Teacher training</span></div></div>
 
+    <!-- ===== B. What is Life App ===== -->
+    <section class="section intro" id="what-is-life-app" aria-labelledby="intro-title">
+      <div class="container">
+        <div class="intro__grid">
+          <div class="intro__art stage3d" data-tilt data-reveal>
+            <div class="stage3d__glow" aria-hidden="true"></div>
+            <div class="stage3d__rig">
+              <div class="phone phone--3d">
+                <div class="phone__screen phone__screen--app phone__screen--sky">
+                  <img src="images/product/app-welcome.webp" width="540" height="1169" alt="Life App welcome screen: “Welcome to Life App, learning is fun and experiential”, with Gappu and Bobo" loading="lazy">
+                </div>
+              </div>
+              <span class="chip chip--coins" aria-hidden="true"><img src="images/illustrations/reward-coins.webp" width="240" height="183" alt="">Reward coins</span>
+              <span class="chip chip--streak" aria-hidden="true"><svg><use href="#i-flame"/></svg>Daily streak</span>
+              <span class="chip chip--quiz" aria-hidden="true"><svg><use href="#i-quiz"/></svg>Quiz of the Day</span>
+              <span class="chip chip--mission" aria-hidden="true"><svg><use href="#i-check"/></svg>Mission complete</span>
+            </div>
+            <img class="intro__tablet" src="images/illustrations/students-learning-on-tablet.webp" width="560" height="421" alt="" loading="lazy">
+          </div>
+          <div class="intro__text" data-reveal>
+            <p class="eyebrow">What is Life App?</p>
+            <h2 id="intro-title">A gamified learning app that makes school subjects feel <em>like play.</em></h2>
+            <p>Life App is a digital platform for children and teachers, built to improve students’ learning outcomes in STEM, social and emotional learning, digital, financial and AI skills.</p>
+            <p>Students learn by playing, completing missions and earning rewards, with their teachers guiding them every step of the way.</p>
+            <ul class="audiences" role="list" aria-label="Who Life App is for">
+              <li class="audience"><img src="images/illustrations/student.webp" width="40" height="40" alt="" loading="lazy">Students</li>
+              <li class="audience"><img src="images/illustrations/teacher.webp" width="40" height="40" alt="" loading="lazy">Teachers</li>
+            </ul>
+          </div>
+        </div>
 
+        <ul class="blend" role="list" aria-label="What Life App combines">
+          <li class="blend__item" data-reveal>
+            <svg class="blend__icon" aria-hidden="true"><use href="#i-book"/></svg>
+            <h3>Learning</h3>
+            <p>Short lessons and videos in science, maths and more.</p>
+          </li>
+          <li class="blend__item" data-reveal>
+            <svg class="blend__icon" aria-hidden="true"><use href="#i-game"/></svg>
+            <h3>Games</h3>
+            <p>Quizzes, coins and leaderboards make practice playful.</p>
+          </li>
+          <li class="blend__item" data-reveal>
+            <svg class="blend__icon" aria-hidden="true"><use href="#i-target"/></svg>
+            <h3>Challenges</h3>
+            <p>Missions give students a clear goal to work towards.</p>
+          </li>
+          <li class="blend__item" data-reveal>
+            <svg class="blend__icon" aria-hidden="true"><use href="#i-layers"/></svg>
+            <h3>Projects</h3>
+            <p>Project-based learning and DIY activities, led by teachers.</p>
+          </li>
+          <li class="blend__item" data-reveal>
+            <svg class="blend__icon" aria-hidden="true"><use href="#i-globe"/></svg>
+            <h3>Real world</h3>
+            <p>Missions take ideas off the screen and into everyday life.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-    <!--====== Jquery js ======-->
-    <script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
-    <script src="assets/js/vendor/modernizr-3.7.1.min.js"></script>
-    
-    <!--====== Bootstrap js ======-->
-    <script src="assets/js/popper.min.js"></script>
-    <script src="assets/js/bootstrap.min.js"></script>
-    
-    
-    <!--====== WOW js ======-->
-    <script src="assets/js/wow.min.js"></script>
-    
-    
-    <!--====== Scrolling Nav js ======-->
-    <script src="assets/js/jquery.easing.min.js"></script>
-    <script src="assets/js/scrolling-nav.js"></script>
-    
-    <!--====== Main js ======-->
-    <script src="assets/js/main.js"></script>
+    <!-- ===== C. Features by audience: pinned horizontal scroll of app screens (rebuilt from the Flutter v2 app, sample data) ===== -->
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="hscroll" data-hscroll>
+        <div class="hscroll__sticky">
+          <div class="container hscroll__head">
+            <div class="section-head">
+              <p class="eyebrow">Features</p>
+              <h2 id="features-title">One app, built for everyone who helps a child <em>learn.</em></h2>
+            </div>
+            <div class="tabs" data-tabs>
+              <div class="tabs__list" role="tablist" aria-label="Features by audience">
+                <button class="tabs__tab" role="tab" id="tab-students" aria-controls="panel-students" aria-selected="true" type="button">For Students</button>
+                <button class="tabs__tab" role="tab" id="tab-teachers" aria-controls="panel-teachers" aria-selected="false" tabindex="-1" type="button">For Teachers</button>
+              </div>
+            </div>
+          </div>
+          <div class="tabs__panel" role="tabpanel" id="panel-students" aria-labelledby="tab-students">
+            <div class="hscroll__track">
+              <article class="fslide">
+                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Missions list with sample missions"><div class="scr-bar"><svg><use href="#a-back"/></svg><span></span></div><div class="scr-body"><div class="scr-row"><p class="scr-title">Missions</p><span class="scr-filter">Filter</span></div><p class="scr-sub">Showing missions for <b>All subjects</b></p><div class="scr-search">Search</div>
+<div class="m-card"><img src="images/illustrations/students-diy-project.webp" alt=""><span class="m-card__tag">ASSIGNED</span><p><b>Build a balloon rocket</b><small>Use a straw, string and a balloon to see how air pushes things forward.</small></p></div>
+<div class="m-card"><img src="images/illustrations/science-flask.webp" alt=""><p><b>Colour-changing water</b><small>Mix turmeric water with soap and record what you notice.</small></p></div></div></div></div></div>
+                <div class="fslide__text"><span class="fslide__num">01</span><h3>Missions and challenges</h3><p>Hands-on missions, including DIY activities, that students complete and submit for their teacher to review.</p></div>
+              </article>
+              <article class="fslide">
+                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " aria-label="Vision video player"><div class="scr-bar scr-bar--dark"><svg><use href="#a-back"/></svg></div>
+<div class="vplayer" data-yt="hAvT1WbjOEE"><img src="https://i.ytimg.com/vi/hAvT1WbjOEE/hqdefault.jpg" alt="" loading="lazy"><button type="button" class="vplayer__btn" aria-label="Play video: Boyle’s Balloon"><svg><use href="#a-play"/></svg></button></div>
+<div class="scr-body"><p class="v-title">BOYLE'S BALLOON - ENGLISH</p><p class="v-desc">This experiment is a graphic demonstration of Boyle's Law</p>
+<div class="v-next"><img src="https://i.ytimg.com/vi/Jty1xy17H5Q/mqdefault.jpg" alt="" loading="lazy"><p><b>STRAW SPRINKLER</b><small>Make this simple sprinkler with a straw &amp; broomstick</small></p></div>
+<span class="scr-btn">Play &amp; Earn</span></div></div></div></div>
+                <div class="fslide__text"><span class="fslide__num">02</span><h3>Vision videos</h3><p>Short learning videos, followed by questions that check what students understood. Press play to try one.</p></div>
+              </article>
+              <article class="fslide">
+                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app app--quiz" aria-label="Quiz of the Day question"><div class="scr-blue"><div class="scr-bar scr-bar--clear"><svg><use href="#a-back"/></svg><span class="q-timer"><svg><use href="#a-timer"/></svg>2m 48s</span></div><p class="q-name">Light and Shadows</p>
+<div class="q-sheet"><p class="q-count">Question <b>2</b> / 5</p><span class="q-prog"><i></i></span><p class="q-text">What do you need to make a shadow?</p><p class="q-hint">Choose an option</p><div class="q-opts" role="group" aria-label="Sample quiz answers"><button type="button" class="q-opt" data-correct="1"><span>A</span>A source of light</button><button type="button" class="q-opt" data-correct="0"><span>B</span>A mirror</button><button type="button" class="q-opt" data-correct="0"><span>C</span>Water</button><button type="button" class="q-opt" data-correct="0"><span>D</span>A sound</button></div><p class="q-result" aria-live="polite"></p></div></div></div></div></div>
+                <div class="fslide__text"><span class="fslide__num">03</span><h3>Quiz of the Day</h3><p>Interactive quizzes that make daily practice quick and fun. Go on, pick an answer.</p></div>
+              </article>
+              <article class="fslide">
+                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Reward history with sample coin balance"><div class="scr-bar"><svg><use href="#a-back"/></svg><span></span></div><div class="scr-body"><p class="scr-title">Reward History</p><div class="bal"><p><span><svg class="c-coin"><use href="#a-coin"/></svg>1,250</span><small>Total Coins Earned</small></p><p class="r"><span>980</span><small>Available Coins</small></p></div>
+<div class="chips"><span class="on">All</span><span>Credits</span><span>Debits</span></div><div class="tx tx--cr"><span class="tx__ico"><svg><use href="#a-out"/></svg></span><p><small>17/12/2026, 10:20 AM</small><b>Quiz of the Day</b><em>quiz</em></p><strong>+20<svg class="c-coin"><use href="#a-coin"/></svg></strong></div><div class="tx tx--cr"><span class="tx__ico"><svg><use href="#a-out"/></svg></span><p><small>17/12/2026, 10:27 AM</small><b>Balloon rocket</b><em>mission</em></p><strong>+50<svg class="c-coin"><use href="#a-coin"/></svg></strong></div><div class="tx tx--db"><span class="tx__ico"><svg><use href="#a-out"/></svg></span><p><small>17/12/2026, 10:34 AM</small><b>School bag</b><em>purchased</em></p><strong>-200<svg class="c-coin"><use href="#a-coin"/></svg></strong></div><div class="tx tx--cr"><span class="tx__ico"><svg><use href="#a-out"/></svg></span><p><small>17/12/2026, 10:41 AM</small><b>Boyle’s Balloon</b><em>vision</em></p><strong>+30<svg class="c-coin"><use href="#a-coin"/></svg></strong></div></div></div></div></div>
+                <div class="fslide__text"><span class="fslide__num">04</span><h3>Reward coins</h3><p>Coins for learning, which students can redeem in the in-app shop.</p></div>
+              </article>
+              <article class="fslide">
+                <div class="fslide__card"><div class="app app--card" role="img" aria-label="Daily streak card from the home screen, with a sample 7-day streak"><div class="streak">
+                    <div class="streak__info">
+                      <p class="streak__count"><svg><use href="#a-fire"/></svg><b>7</b>/30 Days completed</p>
+                      <p class="streak__msg">Complete today’s activity to keep your streak</p>
+                      <p class="streak__row"><svg class="c-coin"><use href="#a-coin"/></svg> 50 Bonus coin reward</p>
+                      <p class="streak__row"><svg class="c-best"><use href="#a-trophy"/></svg> 12 days best streak</p>
+                      <p class="streak__state">Today’s activity is <b>pending</b></p>
+                    </div>
+                    <div class="streak__grid"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="today"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  </div></div></div>
+                <div class="fslide__text"><span class="fslide__num">05</span><h3>Daily streaks</h3><p>A little learning every day keeps the streak alive, with bonus coins for keeping it going.</p></div>
+              </article>
+              <article class="fslide">
+                <div class="phone fslide__phone"><div class="phone__screen"><img src="images/product/game-gabo-run.webp" width="540" height="1169" alt="Gabo Run game screen with Gappu running" loading="lazy"></div></div>
+                <div class="fslide__text"><span class="fslide__num">06</span><h3>Gabo Run game</h3><p>A 3D running game starring Gappu and Bobo, with maths and word questions along the way.</p></div>
+              </article>
+              <article class="fslide">
+                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Leaderboard with sample students"><div class="scr-bar"><svg><use href="#a-back"/></svg><span></span></div><div class="scr-body"><span class="lb-chip">My school · Last 3 months</span><div class="podium"><div class="pod pod--2"><img src="images/app/avatar-3.webp" alt=""><b>Diya</b><span class="pod__score">1,180</span><span class="pod__block">2</span></div><div class="pod pod--1"><img src="images/app/avatar-2.webp" alt=""><b>Kabir</b><span class="pod__score">1,420</span><span class="pod__block">1</span></div><div class="pod pod--3"><img src="images/app/avatar-4.webp" alt=""><b>Meera</b><span class="pod__score">1,050</span><span class="pod__block">3</span></div></div><div class="lpanel"><div class="lmine"><small>My Rank</small><div class="lrow"><img src="images/app/avatar.webp" alt=""><p><b>Aarav</b><small>Class 6 A</small></p><span class="lrow__rank">#4</span><strong>990</strong></div></div><div class="lrow"><img src="images/app/avatar-5.webp" alt=""><p><b>Rohan</b><small>Class 6 A</small></p><span class="lrow__rank">#5</span><strong>940</strong></div><div class="lrow"><img src="images/app/avatar-6.webp" alt=""><p><b>Isha</b><small>Class 6 A</small></p><span class="lrow__rank">#6</span><strong>910</strong></div></div></div></div></div></div>
+                <div class="fslide__text"><span class="fslide__num">07</span><h3>Leaderboards</h3><p>See how you rank in your class, your school and across Life App.</p></div>
+              </article>
+            </div>
+          </div>
+          <div class="tabs__panel" role="tabpanel" id="panel-teachers" aria-labelledby="tab-teachers" hidden>
+            <div class="hscroll__track">
+              <article class="fslide">
+                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Lesson plans list"><div class="scr-bar"><svg><use href="#a-back"/></svg><span></span><span class="scr-filter">Filter</span></div><div class="scr-body"><p class="scr-title">Lessons</p><div class="scr-search">Search</div><p class="scr-sub">Current language: English</p><div class="lesson"><svg><use href="#a-board"/></svg><span>Light: how shadows form</span><svg class="lesson__go"><use href="#a-chev"/></svg></div><div class="lesson"><svg><use href="#a-board"/></svg><span>Fractions with paper strips</span><svg class="lesson__go"><use href="#a-chev"/></svg></div><div class="lesson"><svg><use href="#a-board"/></svg><span>Measuring with non-standard units</span><svg class="lesson__go"><use href="#a-chev"/></svg></div><div class="lesson"><svg><use href="#a-board"/></svg><span>Plants: parts and functions</span><svg class="lesson__go"><use href="#a-chev"/></svg></div><div class="lesson"><svg><use href="#a-board"/></svg><span>Magnets around us</span><svg class="lesson__go"><use href="#a-chev"/></svg></div></div></div></div></div>
+                <div class="fslide__text"><span class="fslide__num">01</span><h3>Learning resources</h3><p>Science and maths demo lesson plans, Concept Cartoons, and Jigyasa and Pragya DIY activities.</p></div>
+              </article>
+              <article class="fslide">
+                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Challenges hub"><div class="scr-bar"><svg><use href="#a-back"/></svg><span></span></div><div class="scr-body"><p class="scr-title">Challenges</p><div class="hubgrid"><div class="hub"><b>Mission</b><small>Hands-on projects</small><img src="images/app/mission.webp" alt=""></div><div class="hub"><b>Vision</b><small>Watch and answer</small><img src="images/app/vision.webp" alt=""></div><div class="hub"><b>Quiz</b><small>Quick checks</small><img src="images/app/quiz.webp" alt=""></div><div class="hub"><b>Concept Cartoon</b><small>Spark discussion</small><img src="images/app/concept-cartoon.webp" alt=""></div></div></div></div></div></div>
+                <div class="fslide__text"><span class="fslide__num">02</span><h3>Project-based learning</h3><p>PBL classroom activities mapped to textbook chapters.</p></div>
+              </article>
+              <article class="fslide">
+                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Assign Mission dialog"><div class="scr-bar"><svg><use href="#a-back"/></svg><span>Balloon rocket</span></div><div class="scr-body scr-dim"><div class="m-card"><img src="images/illustrations/students-diy-project.webp" alt=""><p><b>Build a balloon rocket</b><small>Use a straw, string and a balloon.</small></p></div></div>
+<div class="dlg"><p class="dlg__t">Assign Mission<span><svg><use href="#a-close"/></svg></span></p><p class="dlg__s">Choose how you want to send this mission to your students</p>
+<div class="dopt"><span class="dopt__ico"><img src="images/app/logo-tile.webp" alt=""></span><p><b>Assign via Life App</b><small>Send it directly to students inside the app</small></p><svg><use href="#a-chev"/></svg></div>
+<div class="dopt dopt--wa"><span class="dopt__ico"><svg><use href="#a-whatsapp"/></svg></span><p><b>Assign via WhatsApp</b><small>Share the mission with a WhatsApp group</small></p><svg><use href="#a-chev"/></svg></div></div></div></div></div>
+                <div class="fslide__text"><span class="fslide__num">03</span><h3>Assign missions</h3><p>Assign missions and homework to your class, and share them with parents on WhatsApp.</p></div>
+              </article>
+              <article class="fslide">
+                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Review a student submission"><div class="scr-blue"><div class="scr-bar scr-bar--clear"><svg><use href="#a-back"/></svg><span>Review</span></div><div class="rv-head"><b>Build a balloon rocket</b><small>Submitted by Diya</small><small>17 Dec 2026</small></div>
+<div class="q-sheet"><p><b>Task:</b> Build a balloon rocket and test how far it travels.</p><p><b>Student comment:</b> Our rocket went 3 metres!</p><p><b>Student submitted image:</b></p><img class="rv-img" src="images/illustrations/students-diy-project.webp" alt=""><div class="rv-btns"><span class="scr-btn scr-btn--orange">Reject</span><span class="scr-btn">Approve</span></div></div></div></div></div></div>
+                <div class="fslide__text"><span class="fslide__num">04</span><h3>Review student work</h3><p>Approve or reject submissions, keeping every student engaged.</p></div>
+              </article>
+              <article class="fslide">
+                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Class progress report"><div class="scr-bar"><svg><use href="#a-back"/></svg><span>Report</span></div><div class="rp-head"><p><b>Class 6 A</b> • <span>32 students</span></p><div class="rp-pills"><span>Science</span><span>Select date range</span></div></div><div class="scr-body"><div class="stgrid"><div class="st"><svg><use href="#a-play"/></svg><b>48</b><small>Visions Completed</small></div><div class="st"><svg><use href="#a-check"/></svg><b>36</b><small>Missions Completed</small></div><div class="st"><svg><use href="#a-sparkle"/></svg><b>52</b><small>Quiz set Completed</small></div></div><div class="stgrid stgrid--2"><div class="st"><svg class="c-coin"><use href="#a-coin"/></svg><b>2,140</b><small>Coins Earned</small></div><div class="st"><svg><use href="#a-store"/></svg><b>860</b><small>Coins Redeemed</small></div></div>
+<div class="rp-card"><p class="rp-card__t">Mission Stats <span>72%</span></p><p><span>Assigned</span><b>50</b></p><p><span>Completed</span><b>36</b></p><p><span>Coins earned</span><b>1,800</b></p></div><div class="rv-btns"><span class="scr-btn">View Students</span><span class="scr-btn scr-btn--orange">Download Report</span></div></div></div></div></div>
+                <div class="fslide__text"><span class="fslide__num">05</span><h3>Track progress</h3><p>Class progress reports and downloadable report cards.</p></div>
+              </article>
+              <article class="fslide">
+                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Teacher training card"><div class="scr-bar"><svg><use href="#a-back"/></svg><span>Training</span></div><div class="scr-body"><div class="tr-card"><span class="tr-badge"><svg><use href="#a-sparkle"/></svg></span><b>Grow Your Teaching Practice</b><i>Self-paced, certified courses in experiential learning.</i><span class="tr-play"><svg><use href="#a-play"/></svg></span></div>
+<div class="course"><small>Life Lab Science Programme</small><b>STEM Pedagogy Certification 1</b><p>Master inquiry-based science teaching with the 5E model and hands-on lab strategies</p><span class="course__bar"><i></i></span><small>6 modules · 75% complete</small></div></div></div></div></div>
+                <div class="fslide__text"><span class="fslide__num">06</span><h3>Teacher training</h3><p>Self-paced, certified courses in experiential learning.</p></div>
+              </article>
+            </div>
+          </div>
+          <p class="container hscroll__note">App screens rebuilt from Life App with sample names and numbers, for illustration.</p>
+          <span class="hscroll__progress" aria-hidden="true"><i></i></span>
+        </div>
+      </div>
+    </section>
 
-    <!--====== count-up js ======-->
-    <script src="assets/js/count-up.min.js"></script>
-    
+    <!-- ===== Characters & Gabo Run (real screens captured from the app's own game build) ===== -->
+    <section class="section characters" id="gabo-run" aria-labelledby="characters-title">
+      <div class="container characters__grid">
+        <div class="characters__copy" data-reveal>
+          <p class="eyebrow">Meet the gang</p>
+          <h2 id="characters-title">Gappu and Bobo make every lesson an <em>adventure.</em></h2>
+          <p class="characters__lead">The two friends welcome students into Life App, cheer them through quizzes and missions, and star in <strong>Gabo Run</strong>, the app’s own 3D running game.</p>
+
+          <ul class="cast" role="list">
+            <li class="cast__card">
+              <img src="images/illustrations/gappu-3d.webp" width="420" height="456" alt="Gappu in 3D, wearing a blue school bag" loading="lazy">
+              <span>Gappu</span>
+            </li>
+            <li class="cast__card">
+              <img src="images/illustrations/bobo-3d.webp" width="420" height="456" alt="Bobo in 3D, wearing a pink school bag" loading="lazy">
+              <span>Bobo</span>
+            </li>
+          </ul>
+
+          <ul class="run-facts" role="list">
+            <li><svg aria-hidden="true"><use href="#i-quiz"/></svg>Answer maths and word questions as you run</li>
+            <li><svg aria-hidden="true"><use href="#i-star"/></svg>Level up from Sprout to Explorer to Pro</li>
+            <li><svg aria-hidden="true"><use href="#i-coins"/></svg>Spend earned coins on shoes and rides</li>
+          </ul>
+        </div>
+
+        <div class="characters__stage" data-reveal>
+          <div class="phone">
+            <div class="phone__screen phone__screen--app phone__screen--sky" style="--screen-top: #66B4F5">
+              <!-- 10 s of real Gabo Run gameplay (recorded from the game, played automatically, no audio). The hand replays the swipes. -->
+              <div class="gameplay" data-gameplay data-gestures='[{"t":1.23,"g":"left"},{"t":3.99,"g":"left"},{"t":7.05,"g":"up"}]'>
+                <video muted loop playsinline preload="none" poster="images/product/gabo-run-poster.webp" width="390" height="844" aria-label="Gabo Run gameplay: Gappu runs, answers “Which is SMALLER?” by switching to the 5 lane, and earns coins">
+                  <source src="images/product/gabo-run-gameplay.mp4" type="video/mp4">
+                </video>
+                <span class="gameplay__touch" aria-hidden="true"><i class="gameplay__ripple"></i><img src="images/illustrations/hand-pointer.webp" width="256" height="256" alt=""></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Gabo Run strip: Gappu runs, then Bobo rides her skateboard (never together), past the game's two obstacle types -->
+      <div class="runner" aria-hidden="true" data-runner>
+        <svg width="0" height="0" style="position:absolute"><defs>
+          <pattern id="rw" width="14" height="17" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="14" height="17" fill="#fff"/><rect width="7" height="17" fill="#E8434F"/></pattern>
+          <pattern id="yb" width="14" height="17" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="14" height="17" fill="#FFD23F"/><rect width="7" height="17" fill="#2A2A33"/></pattern>
+        </defs></svg>
+        <span class="obstacle obstacle--low" style="--x: 26%"><svg viewBox="0 0 70 40"><rect x="7" y="20" width="4" height="20" fill="#55606E"/><rect x="59" y="20" width="4" height="20" fill="#55606E"/><rect x="3" y="37" width="12" height="3" rx="1" fill="#55606E"/><rect x="55" y="37" width="12" height="3" rx="1" fill="#55606E"/><rect x="0" y="6" width="70" height="17" rx="2" fill="url(#rw)"/></svg></span>
+        <span class="obstacle obstacle--high" style="--x: 55%"><svg viewBox="0 0 80 132"><rect x="3" y="8" width="5" height="124" fill="#55606E"/><rect x="72" y="8" width="5" height="124" fill="#55606E"/><circle cx="5.5" cy="6" r="5" fill="#FF5A3A"/><circle cx="74.5" cy="6" r="5" fill="#FF5A3A"/><rect x="0" y="14" width="80" height="17" rx="2" fill="url(#yb)"/></svg></span>
+        <span class="obstacle obstacle--low obstacle--extra" style="--x: 82%"><svg viewBox="0 0 70 40"><rect x="7" y="20" width="4" height="20" fill="#55606E"/><rect x="59" y="20" width="4" height="20" fill="#55606E"/><rect x="3" y="37" width="12" height="3" rx="1" fill="#55606E"/><rect x="55" y="37" width="12" height="3" rx="1" fill="#55606E"/><rect x="0" y="6" width="70" height="17" rx="2" fill="url(#rw)"/></svg></span>
+        <span class="rider rider--gappu"><span class="runner__sprite"></span></span>
+        <span class="rider rider--bobo"><img src="images/illustrations/bobo-skate.webp" width="108" height="184" alt=""><img class="rider__board" src="images/illustrations/skateboard.webp" width="240" height="57" alt=""></span>
+      </div>
+    </section>
+
+    <!-- ===== D. Explore Life App: Phase 2 demo slot ===== -->
+    <section class="section demo" id="explore" aria-labelledby="explore-title">
+      <div class="container demo__grid">
+        <div class="demo__copy" data-reveal>
+          <p class="eyebrow">Explore Life App</p>
+          <h2 id="explore-title">Experience Life App <em>Before You Download.</em></h2>
+          <p class="demo__lead">Explore how students discover activities, complete challenges, play quizzes and track their learning journey.</p>
+          <ol class="demo__steps" role="list">
+            <li>Discover activities</li>
+            <li>Complete a challenge</li>
+            <li>Play a quiz</li>
+            <li>Track your learning journey</li>
+          </ol>
+          <div class="demo__actions">
+            <a class="btn btn--light store-btn" href="https://play.google.com/store/apps/details?id=com.life.lab" rel="noopener">
+              <svg aria-hidden="true"><use href="#i-play-store"/></svg>
+              <span><small>Get it free on</small>Google Play</span>
+            </a>
+          </div>
+          <p class="demo__note">An interactive preview is on its way. Until then, the full app is free to download.</p>
+        </div>
+
+        <div class="demo__stage">
+          <div class="phone">
+            <!-- Phase 2: replace this slot's contents with the interactive demo -->
+            <div class="phone__screen" data-demo-slot>
+              <div class="demo-poster">
+                <img class="demo-poster__logo" src="images/brand/lifeapp-logo-white.webp" width="192" height="183" alt="" loading="lazy">
+                <span class="badge">Coming soon</span>
+                <p class="demo-poster__title">Interactive preview</p>
+                <p class="demo-poster__text">Try Life App right here in your browser.</p>
+                <div class="demo-poster__cast">
+                  <img src="images/illustrations/bobo-welcoming.webp" width="420" height="617" alt="" loading="lazy">
+                  <img src="images/illustrations/gappu-waving.webp" width="420" height="625" alt="" loading="lazy">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== E. The problem we are solving (figures and sources from the current site's charts) ===== -->
+    <section class="section section--tint problem" id="problem" aria-labelledby="problem-title">
+      <div class="container">
+        <div class="problem__top">
+          <div class="problem__intro" data-reveal>
+            <p class="eyebrow">The problem we’re solving</p>
+            <h2 id="problem-title">Education disparity among children from <em>low-income communities.</em></h2>
+            <ul class="problem__points" role="list">
+              <li>
+                <h3>Access shapes learning</h3>
+                <p>Where a child grows up still decides how well they learn. Children from marginalised communities have far fewer chances to catch up outside school.</p>
+              </li>
+              <li>
+                <h3>Classrooms are stretched</h3>
+                <p>Many teachers say they are overburdened and need simpler tools, which leaves little room for hands-on, engaging lessons.</p>
+              </li>
+              <li>
+                <h3>Doing beats memorising</h3>
+                <p>Learning sticks when children try things for themselves. Playful, experiential activities give every child a reason to stay curious.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="gap-charts" data-reveal>
+            <figure class="gap-chart">
+              <figcaption>
+                <strong>Class 3 students who can read Class 2 level text</strong>
+                <span>ASER 2023</span>
+              </figcaption>
+              <div class="gap-chart__row">
+                <span class="gap-chart__label">Marginalised communities</span>
+                <span class="gap-chart__bar gap-chart__bar--low" style="--v: 39%"><b>39%</b></span>
+              </div>
+              <div class="gap-chart__row">
+                <span class="gap-chart__label">Advantaged groups</span>
+                <span class="gap-chart__bar" style="--v: 60%"><b>60%</b></span>
+              </div>
+            </figure>
+            <figure class="gap-chart">
+              <figcaption>
+                <strong>Access to private tuition and extracurricular activities</strong>
+              </figcaption>
+              <div class="gap-chart__row">
+                <span class="gap-chart__label">Marginalised communities</span>
+                <span class="gap-chart__bar gap-chart__bar--low" style="--v: 30%"><b>30%</b></span>
+              </div>
+              <div class="gap-chart__row">
+                <span class="gap-chart__label">Advantaged groups</span>
+                <span class="gap-chart__bar" style="--v: 90%"><b>90%</b></span>
+              </div>
+            </figure>
+          </div>
+        </div>
+
+        <ul class="rings" role="list">
+          <li class="ring" style="--p: 65" data-reveal>
+            <span class="ring__value" aria-hidden="true">65%</span>
+            <p><span class="visually-hidden">65% </span>of teachers say they are overburdened in schools.</p>
+            <small>National Achievement Survey 2021</small>
+          </li>
+          <li class="ring" style="--p: 80" data-reveal>
+            <span class="ring__value" aria-hidden="true">80%</span>
+            <p><span class="visually-hidden">80% </span>of teachers in India want more tools to simplify their workload.</p>
+            <small>National Teachers Survey 2022</small>
+          </li>
+          <li class="ring" style="--p: 70" data-reveal>
+            <span class="ring__value" aria-hidden="true">70%</span>
+            <p><span class="visually-hidden">70% </span>of children in underserved communities have no access to formal career guidance.</p>
+            <small>Ministry of Education, India, 2021</small>
+          </li>
+        </ul>
+
+        <div class="approach">
+          <h3 class="approach__title">How Life App responds</h3>
+          <ol class="approach__list" role="list">
+            <li data-reveal>
+              <svg aria-hidden="true"><use href="#i-game"/></svg>
+              <p><strong>Gamified learning for children.</strong> STEM and 21st-century skills through interactive challenges, including DIY activities.</p>
+            </li>
+            <li data-reveal>
+              <svg aria-hidden="true"><use href="#i-layers"/></svg>
+              <p><strong>Tools for teachers.</strong> Ready-made project-based learning resources that make hands-on lessons easier to run.</p>
+            </li>
+            <li data-reveal>
+              <svg aria-hidden="true"><use href="#i-chart"/></svg>
+              <p><strong>Data that guides support.</strong> Usage data drives school ratings and donor engagement. <a href="#impact">See how</a></p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== F. Vision & Mission (wording from the live site) ===== -->
+    <section class="section purpose" id="vision-mission" aria-labelledby="purpose-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Our purpose</p>
+          <h2 id="purpose-title">Why Life App <em>exists</em></h2>
+        </div>
+        <div class="purpose__grid">
+          <article class="purpose__card purpose__card--vision" data-reveal>
+            <h3 class="purpose__label">Our Vision</h3>
+            <p class="purpose__statement">We envision a world where applied learning happens through engaging digital games, unlocking the scientific curiosity and potential of millions of students in India.</p>
+            <img class="purpose__art" src="images/illustrations/science-flask.webp" width="240" height="240" alt="" loading="lazy">
+          </article>
+          <article class="purpose__card purpose__card--mission" data-reveal>
+            <h3 class="purpose__label">Our Mission</h3>
+            <p class="purpose__statement">To make learning fun and experiential by enabling students to play, learn and earn through collaborative games and projects with real-world challenges.</p>
+            <img class="purpose__art" src="images/illustrations/reward-coins.webp" width="240" height="183" alt="" loading="lazy">
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== G. Learning domains (subjects found in the app) ===== -->
+    <section class="section section--tint domains" id="domains" aria-labelledby="domains-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Learning domains</p>
+          <h2 id="domains-title">What children <em>learn</em> on Life App</h2>
+        </div>
+        <ul class="domain-grid" role="list">
+          <li class="domain domain--science" data-reveal>
+            <span class="domain__icon"><svg aria-hidden="true"><use href="#i-flask"/></svg></span>
+            <h3>Science</h3>
+            <p>Experiments, DIY activities and missions that spark scientific curiosity.</p>
+          </li>
+          <li class="domain domain--maths" data-reveal>
+            <span class="domain__icon"><svg aria-hidden="true"><use href="#i-maths"/></svg></span>
+            <h3>Mathematics</h3>
+            <p>Concepts practised through challenges, quizzes and classroom activities.</p>
+          </li>
+          <li class="domain domain--finance" data-reveal>
+            <span class="domain__icon"><svg aria-hidden="true"><use href="#i-wallet"/></svg></span>
+            <h3>Financial literacy</h3>
+            <p>Short videos that introduce money and how it’s used every day.</p>
+          </li>
+          <li class="domain domain--ai" data-reveal>
+            <span class="domain__icon"><svg aria-hidden="true"><use href="#i-cpu"/></svg></span>
+            <h3>AI and data</h3>
+            <p>An early introduction to artificial intelligence and working with data.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== H. Impact and transparency (the organisation's model, no figures) ===== -->
+    <section class="section impact" id="impact" aria-labelledby="impact-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Our impact model</p>
+          <h2 id="impact-title">Learning data that builds <em>trust.</em></h2>
+          <p>Every mission, quiz and video in Life App leaves a record of learning. That record helps match schools with the support they really need.</p>
+        </div>
+
+        <ol class="cycle" role="list">
+          <li class="cycle__step" data-reveal>
+            <span class="cycle__icon"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <h3>Students engage</h3>
+            <p>Children learn and play on Life App with their teachers.</p>
+          </li>
+          <li class="cycle__step" data-reveal>
+            <span class="cycle__icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>
+            <h3>Usage is measured</h3>
+            <p>Participation and engagement show how each school is learning.</p>
+          </li>
+          <li class="cycle__step" data-reveal>
+            <span class="cycle__icon"><svg aria-hidden="true"><use href="#i-star"/></svg></span>
+            <h3>Schools are rated</h3>
+            <p>Usage data drives school ratings and rating certificates.</p>
+          </li>
+          <li class="cycle__step" data-reveal>
+            <span class="cycle__icon"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>
+            <h3>Donors give with confidence</h3>
+            <p>Support goes where it is needed, matched to each school’s real needs.</p>
+          </li>
+        </ol>
+
+        <ul class="impact__values" role="list">
+          <li><strong>Transparent.</strong> Rating certificates show donors where their support goes.</li>
+          <li><strong>Targeted.</strong> Help reaches the schools and needs that matter most.</li>
+          <li><strong>Efficient.</strong> Every contribution is put to work where it has the most impact.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== I. Sustainable Development Goals (tiles use official SDG colours; swap in official UN icons when approved) ===== -->
+    <section class="section section--tint sdg" id="sdg" aria-labelledby="sdg-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Global goals</p>
+          <h2 id="sdg-title">Aligned with the <em>Sustainable Development Goals</em></h2>
+        </div>
+        <ul class="sdg-grid" role="list">
+          <li class="sdg-card" data-reveal>
+            <div class="sdg-tile" style="--sdg: #C5192D"><span class="sdg-tile__num">4</span><span class="sdg-tile__name">Quality education</span></div>
+            <p>Engaging, experiential learning for children who need it most, with better tools for their teachers.</p>
+          </li>
+          <li class="sdg-card" data-reveal>
+            <div class="sdg-tile" style="--sdg: #A21942"><span class="sdg-tile__num">8</span><span class="sdg-tile__name">Decent work and economic growth</span></div>
+            <p>Building 21st-century and financial skills that prepare students for the future world of work.</p>
+          </li>
+          <li class="sdg-card" data-reveal>
+            <div class="sdg-tile" style="--sdg: #DD1367"><span class="sdg-tile__num">10</span><span class="sdg-tile__name">Reduced inequalities</span></div>
+            <p>Narrowing the learning gap between children from low-income and advantaged communities.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== J. Who can participate ===== -->
+    <section class="section participate" id="get-involved" aria-labelledby="participate-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Get involved</p>
+          <h2 id="participate-title">There’s a place for <em>you</em> in Life App.</h2>
+        </div>
+        <ul class="path-grid" role="list">
+          <li class="path" id="for-students" data-reveal>
+            <span class="path__icon"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <h3>Students and parents</h3>
+            <p>Learn through missions, quizzes and videos, earn coins and keep a daily streak. Parents get homework updates from teachers on WhatsApp.</p>
+            <a class="link-arrow" href="https://play.google.com/store/apps/details?id=com.life.lab" rel="noopener">Download the app <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+          <li class="path" id="for-schools" data-reveal>
+            <span class="path__icon"><svg aria-hidden="true"><use href="#i-school"/></svg></span>
+            <h3>Teachers and schools</h3>
+            <p>Bring ready-made activities, project-based learning, progress reports and teacher training into your classrooms.</p>
+            <a class="link-arrow" href="mailto:info@life-app.ai?subject=Introducing%20Life%20App%20to%20our%20school">Introduce Life App to your school <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+          <li class="path" id="for-donors" data-reveal>
+            <span class="path__icon"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>
+            <h3>Donors and CSR organisations</h3>
+            <p>Support schools through transparent, data-driven partnerships, guided by school ratings and real needs.</p>
+            <a class="link-arrow" href="mailto:info@life-app.ai?subject=Supporting%20Life%20App%20(CSR%20%2F%20donation)">Support the mission <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+          <li class="path" id="for-partners" data-reveal>
+            <span class="path__icon"><svg aria-hidden="true"><use href="#i-link"/></svg></span>
+            <h3>Partners</h3>
+            <p>Work with us to bring playful, experiential learning to more children and schools.</p>
+            <a class="link-arrow" href="mailto:info@life-app.ai?subject=Partnering%20with%20Life%20App">Become a partner <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== K. About us ===== -->
+    <section class="section section--tint about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__org" data-reveal>
+            <p class="eyebrow">About us</p>
+            <h2 id="about-title">Made at <em>Life Lab.</em></h2>
+            <p>Life App is supported by the <strong>Life Lab programme</strong> of <strong>Women’s Organisation for Socio-Cultural Awareness</strong>, which works to make STEM learning playful for school children.</p>
+            <p>Life App gamifies STEM and 21st-century learning for children and equips teachers to run project-based learning in their classrooms.</p>
+            <a class="link-arrow" href="https://life-lab.org" rel="noopener">Visit Life Lab <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <img class="about__art" src="images/illustrations/gappu-at-desk.webp" width="480" height="399" alt="Gappu raising his hand at his school desk" loading="lazy">
+        </div>
+
+        <h3 class="team__title">Core team</h3>
+        <ul class="team-grid" role="list">
+          <li class="member" data-reveal>
+            <img src="images/team/nilangshu.webp" width="200" height="200" alt="Nilangshu" loading="lazy">
+            <h4>Nilangshu</h4>
+            <p>Tech entrepreneur in residence</p>
+            <a class="member__link" href="https://www.linkedin.com/in/nilangshu-chattopadhyay/" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span class="visually-hidden">Nilangshu on LinkedIn</span></a>
+          </li>
+          <li class="member" data-reveal>
+            <img src="images/team/vijay.webp" width="200" height="200" alt="Vijay" loading="lazy">
+            <h4>Vijay</h4>
+            <p>R&amp;D (Content) Head</p>
+            <a class="member__link" href="https://www.linkedin.com/in/vijay-kumarm/" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span class="visually-hidden">Vijay on LinkedIn</span></a>
+          </li>
+          <li class="member" data-reveal>
+            <img src="images/team/reep.webp" width="200" height="200" alt="Reep" loading="lazy">
+            <h4>Reep</h4>
+            <p>AI/ML expert</p>
+          </li>
+          <li class="member" data-reveal>
+            <img src="images/team/omkar.webp" width="200" height="200" alt="Omkar" loading="lazy">
+            <h4>Omkar</h4>
+            <p>Technology manager</p>
+            <a class="member__link" href="https://www.linkedin.com/in/omkarchoudhury/" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span class="visually-hidden">Omkar on LinkedIn</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== L. Final call to action ===== -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-band__inner">
+        <div class="cta-band__copy">
+          <h2 id="cta-title">Help every child <em>enjoy learning.</em></h2>
+          <p>Download the app, bring it to your school, or partner with us to reach more children.</p>
+          <div class="cta-band__actions">
+            <a class="btn btn--light store-btn" href="https://play.google.com/store/apps/details?id=com.life.lab" rel="noopener">
+              <svg aria-hidden="true"><use href="#i-play-store"/></svg>
+              <span><small>Free on</small>Google Play</span>
+            </a>
+            <a class="btn btn--ghost-light" href="mailto:info@life-app.ai">
+              <svg aria-hidden="true"><use href="#i-mail"/></svg>
+              Contact us
+            </a>
+          </div>
+          <div class="qr-card qr-card--cta">
+            <img src="images/brand/qr-google-play.svg" width="360" height="360" alt="QR code linking to Life App on Google Play" loading="lazy">
+            <p><strong>Scan to download</strong>Point your phone camera at the code to open Life App on Google Play.</p>
+          </div>
+          <ul class="cta-band__links" role="list">
+            <li><a href="#for-schools">Introduce Life App to your school</a></li>
+            <li><a href="#for-donors">Support the mission</a></li>
+            <li><a href="#for-partners">Become a partner</a></li>
+          </ul>
+        </div>
+        <img class="cta-band__art" src="images/illustrations/gappu-bobo-cheering.webp" width="476" height="338" alt="" loading="lazy">
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="#top">
+            <img src="images/brand/lifeapp-logo-white.webp" width="44" height="42" alt="" loading="lazy">
+            Life App
+          </a>
+          <p>Life App is supported by the <a href="https://life-lab.org" rel="noopener">Life Lab programme</a> of Women’s Organisation for Socio-Cultural Awareness.</p>
+        </div>
+        <div>
+          <h2 class="footer__title">Life App</h2>
+          <ul class="footer__links" role="list">
+            <li><a href="#what-is-life-app">Life App</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#explore">Explore the app</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.life.lab" rel="noopener">Download App</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Organisation</h2>
+          <ul class="footer__links" role="list">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#impact">Our Impact</a></li>
+            <li><a href="#for-schools">For Schools</a></li>
+            <li><a href="#for-donors">For Donors</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Contact</h2>
+          <ul class="footer__links" role="list">
+            <li><a href="mailto:info@life-app.ai">info@life-app.ai</a></li>
+            <li><a href="https://life-app.ai/">www.life-app.ai</a></li>
+            <li><a class="footer__social" href="https://www.linkedin.com/company/life-lab/" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>Life Lab on LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__wordmark" aria-hidden="true">Life App</p>
+      <div class="footer__bottom">
+        <p>© 2023–2026 Life App. All rights reserved.</p>
+        <p>
+          <a href="https://app.life-lab.org/privacy/" rel="noopener">Privacy Policy</a>
+          &nbsp;·&nbsp;
+          <a href="https://app.life-lab.org/terms/" rel="noopener">Terms and Conditions</a>
+        </p>
+      </div>
+    </div>
+  </footer>
 </body>
-
 </html>

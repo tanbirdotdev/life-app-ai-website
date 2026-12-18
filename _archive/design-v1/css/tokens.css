@@ -1,0 +1,54 @@
+/* Life App design tokens. Brand blues come from the app's lib/core/theme/app_colors.dart. */
+:root {
+  /* Brand */
+  --blue-sky: #0091EA;      /* primary gradient 1: decorative fills, icons, never body text on white */
+  --blue: #304FFE;          /* primary actions */
+  --blue-strong: #2539BE;   /* hover / pressed */
+  --blue-deep: #1A237E;     /* headings, dark sections */
+  --blue-splash: #0D47A1;   /* dark-section accents */
+  --orange: #FF6D00;        /* logo dots: small highlights only */
+  --amber: #FFAB00;         /* badges with dark text */
+
+  /* Neutrals (blue-tinted) */
+  --ink: #1A237E;
+  --text: #33395C;
+  --text-muted: #555C7E;
+  --line: #E1E6F5;
+  --surface: #FFFFFF;
+  --surface-tint: #F4F7FE;
+  --surface-sky: #E6F4FD;
+
+  /* Type */
+  --font-display: "Nunito", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.9375rem;
+  --fs-base: 1.0625rem;
+  --fs-lg: 1.25rem;
+  --fs-h3: 1.375rem;
+  --fs-h2: clamp(1.875rem, 1.3rem + 2.2vw, 2.75rem);
+  --fs-h1: clamp(2.375rem, 1.5rem + 3.6vw, 4rem);
+
+  /* Space (spacious marketing scale) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --section-y: clamp(4rem, 2.5rem + 6vw, 7.5rem);
+  --container: 72rem;
+  --gutter: clamp(1.25rem, 0.8rem + 2vw, 2rem);
+
+  /* Shape & motion */
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --shadow-soft: 0 1px 2px rgb(26 35 126 / 0.06), 0 8px 24px -12px rgb(26 35 126 / 0.18);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur: 220ms;
+  --header-h: 72px;
+}

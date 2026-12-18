@@ -1,0 +1,92 @@
+/* Explore Life App: self-contained demo component.
+   Phase 2 replaces the contents of [data-demo-slot] with the interactive demo
+   (e.g. <iframe src="demo/index.html" title="Life App interactive demo">); nothing else here needs to change. */
+
+.demo {
+  position: relative;
+  overflow: hidden;
+  background: var(--blue-deep);
+  color: #DCE3FF;
+}
+.demo::before { /* single soft light, no busy decoration */
+  content: "";
+  position: absolute;
+  width: 46rem; height: 46rem;
+  right: -12rem; top: 50%;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(0 145 234 / 0.35), transparent);
+  pointer-events: none;
+}
+
+.demo__grid {
+  position: relative;
+  display: grid;
+  gap: var(--space-7);
+  align-items: center;
+  grid-template-columns: 1.1fr 1fr;
+}
+.demo h2 { color: #fff; }
+.demo .eyebrow { color: #8FD3FF; }
+.demo__lead { margin-top: var(--space-4); font-size: var(--fs-lg); max-width: 34rem; }
+
+.demo__steps { margin-top: var(--space-6); display: grid; gap: var(--space-3); counter-reset: step; }
+.demo__steps li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  counter-increment: step;
+  font-weight: 500;
+  color: #fff;
+}
+.demo__steps li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  border: 2px solid rgb(255 255 255 / 0.25);
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: var(--fs-sm);
+  color: #8FD3FF;
+}
+
+.demo__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-6); }
+.demo__note { margin-top: var(--space-4); font-size: var(--fs-sm); color: #AEB9EE; }
+
+.demo__stage { display: flex; justify-content: center; }
+.demo .phone { --phone-w: 310px; box-shadow: inset 0 0 0 2px #3A438C, 0 40px 80px -30px rgb(0 0 0 / 0.6); }
+
+/* Placeholder poster shown inside the phone until Phase 2 */
+.demo-poster {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  padding: 64px 22px 0;
+  text-align: center;
+  background: linear-gradient(170deg, var(--blue) 0%, var(--blue-strong) 55%, var(--blue-deep) 100%);
+  color: #fff;
+}
+.demo-poster__logo { width: 64px; height: auto; }
+.demo-poster .badge { margin-top: var(--space-5); }
+.demo-poster__title {
+  margin-top: var(--space-3);
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 900;
+  line-height: 1.15;
+  color: #fff;
+}
+.demo-poster__text { margin-top: var(--space-2); font-size: var(--fs-sm); color: #DCE3FF; }
+.demo-poster__cast { display: flex; align-items: flex-end; justify-content: center; gap: 0; margin-top: auto; }
+.demo-poster__cast img { width: 46%; height: auto; }
+.demo-poster__cast img + img { margin-left: -6%; }
+
+@media (max-width: 860px) {
+  .demo__grid { grid-template-columns: 1fr; }
+  .demo__stage { order: -1; }
+  .demo .phone { --phone-w: 270px; }
+}
