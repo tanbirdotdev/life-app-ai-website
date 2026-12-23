@@ -382,11 +382,37 @@ main { counter-reset: sec; }
 .path:hover .link-arrow { color: #8FD3FF; }
 
 /* ---------- K. About ---------- */
-.member { border-radius: var(--radius-lg); border: 1px solid var(--line); background: #fff; }
+/* Team cards: photo first, role as a chip, LinkedIn as a round button on the photo */
+.team-grid { gap: var(--space-4); }
+.member {
+  padding: 10px 10px var(--space-4); border-radius: 24px; border: 1px solid var(--line); background: #fff;
+  text-align: left; transition: transform 300ms var(--ease), box-shadow 300ms var(--ease), border-color 300ms var(--ease);
+}
+.member img {
+  display: block; width: 100%; height: auto; aspect-ratio: 1; margin: 0;
+  border-radius: 16px; object-fit: cover; object-position: center 25%; background: var(--surface-sky);
+}
+.member h4 { margin: var(--space-3) 6px 0; font-size: 1.0625rem; line-height: 1.25; color: var(--ink); }
+.member p {
+  display: inline-block; margin: 6px 6px 0; padding: 3px 10px; border-radius: 10px;
+  background: #EEF1FF; color: #2539BE; font-size: 0.8125rem; font-weight: 700; line-height: 1.4;
+}
+.member__link {
+  position: absolute; top: 18px; right: 18px; display: grid; place-items: center;
+  width: 40px; height: 40px; margin: 0; border-radius: 50%;
+  background: #fff; color: #0A66C2; box-shadow: 0 6px 16px -6px rgb(17 22 63 / 0.35);
+  transition: background-color 200ms var(--ease), color 200ms var(--ease), transform 200ms var(--ease);
+}
+.member__link svg { width: 18px; height: 18px; }
+.member__link:hover, .member__link:focus-visible { background: #0A66C2; color: #fff; transform: scale(1.06); }
+.member__link:focus-visible { outline: 3px solid #8FD3FF; outline-offset: 2px; }
 @media (hover: hover) {
   .member img { filter: grayscale(1); transition: filter 400ms var(--ease); }
+  .member:hover { transform: translateY(-4px); border-color: transparent; box-shadow: 0 22px 44px -24px rgb(26 35 126 / 0.4); }
   .member:hover img { filter: none; }
 }
+@media (hover: none) { .member img { filter: grayscale(1); } }
+@media (prefers-reduced-motion: reduce) { .member, .member__link { transition: none; } .member:hover { transform: none; } }
 
 /* ---------- L. Final CTA ---------- */
 .cta-band { background: radial-gradient(50rem 30rem at 15% 0%, rgb(0 145 234 / 0.6), transparent 60%), var(--blue); }
