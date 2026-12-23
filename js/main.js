@@ -281,3 +281,13 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { threshold: 0.25 }).observe(box);
   });
 });
+
+// Explore Life App: open the live app in its own phone-sized window (the link's new tab is the fallback)
+document.querySelectorAll('[data-open-app]').forEach((a) => {
+  a.addEventListener('click', (e) => {
+    const h = Math.min(screen.availHeight - 40, 920);
+    const w = Math.min(screen.availWidth - 40, Math.round(h * 0.95)); // room for Gappu and Bobo beside the phone
+    const win = window.open(a.href, 'lifeapp-explore', `popup,width=${w},height=${h},left=${Math.round((screen.availWidth - w) / 2)},top=20`);
+    if (win) { e.preventDefault(); win.focus(); }
+  });
+});

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore Life App</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="images/brand/favicon-48.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap">
+  <style>
+    /* The live app at phone size (390 x 844), scaled to fit whatever window it opens in */
+    :root { --w: 390px; --h: 844px; --bezel: 12px; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: grid; place-items: center; overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 45%, #DCE6FF 0 34%, transparent 34.2%),
+        linear-gradient(180deg, #FFFFFF 0%, #F3F6FC 72%, #E6ECF7 72%, #E6ECF7 100%);
+      font-family: "Comic Neue", "Comic Sans MS", system-ui, sans-serif; color: #fff;
+    }
+    /* Gappu and Bobo stand on the floor either side of the phone */
+    .cast { position: fixed; bottom: 3vh; width: min(24vw, 210px); height: auto; pointer-events: none; filter: drop-shadow(0 10px 12px rgb(26 35 126 / 0.18)); }
+    .cast--left { left: max(2vw, calc(50% - 400px)); }
+    .cast--right { right: max(2vw, calc(50% - 400px)); }
+    @media (max-width: 620px) { .cast { display: none; } }
+    .device {
+      /* scale is set by the script so the whole phone fits the window */
+      width: calc(var(--w) + 2 * var(--bezel)); height: calc(var(--h) + 2 * var(--bezel));
+      padding: var(--bezel); border-radius: 52px; background: #11163F;
+      box-shadow: inset 0 0 0 2px #2A3170, 0 40px 70px -28px rgb(26 35 126 / 0.45);
+      transform-origin: center; flex: none;
+    }
+    .screen { position: relative; width: var(--w); height: var(--h); border-radius: 40px; overflow: hidden; background: #fff; }
+    .screen iframe { display: block; width: 100%; height: 100%; border: 0; }
+    .overlay {
+      position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 18px;
+      background: linear-gradient(160deg, #304FFE, #1A237E); text-align: center; padding: 24px;
+      transition: opacity 0.4s ease, visibility 0.4s;
+    }
+    .overlay[hidden] { display: grid; opacity: 0; visibility: hidden; }
+    .overlay img { width: 96px; height: auto; }
+    .overlay p { margin: 0; font-size: 1.25rem; font-weight: 700; }
+    .spinner { width: 34px; height: 34px; border-radius: 50%; border: 4px solid rgb(255 255 255 / 0.3); border-top-color: #fff; animation: spin 0.9s linear infinite; }
+    @keyframes spin { to { transform: rotate(1turn); } }
+    @media (prefers-reduced-motion: reduce) { .spinner { animation-duration: 3s; } .overlay { transition: none; } }
+  </style>
+</head>
+<body>
+  <img class="cast cast--left" src="images/illustrations/bobo-welcoming.webp" width="420" height="617" alt="">
+  <img class="cast cast--right" src="images/illustrations/gappu-waving.webp" width="420" height="625" alt="">
+  <div class="device" id="device">
+    <div class="screen">
+      <iframe id="app" src="https://app.life-lab.org/" title="Life App"
+              allow="autoplay; fullscreen; clipboard-write" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <div class="overlay" id="overlay" role="status" aria-live="polite">
+        <img src="images/brand/lifeapp-logo-white.webp" width="192" height="183" alt="">
+        <span class="spinner" aria-hidden="true"></span>
+        <p id="overlay-text">Opening Life App…</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Fit the 390x844 phone inside the window without changing the app's own mobile layout
+    const device = document.getElementById('device');
+    function fit() {
+      const s = Math.min(1, (innerHeight - 24) / device.offsetHeight, (innerWidth - 24) / device.offsetWidth);
+      device.style.transform = `scale(${s})`;
+    }
+    addEventListener('resize', fit); fit();
+
+    // Cover the screen until the app has loaded (Flutter paints shortly after the page's load event)
+    document.getElementById('app').addEventListener('load', () => {
+      setTimeout(() => { document.getElementById('overlay').hidden = true; }, 1500);
+    });
+  </script>
+</body>
+</html>

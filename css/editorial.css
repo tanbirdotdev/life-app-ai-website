@@ -3,8 +3,9 @@
    Loaded last; builds on tokens/base/components/sections. Brand blues unchanged. */
 
 :root {
-  --font-display: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif;
-  --font-accent: "Instrument Serif", Georgia, serif;
+  --font-display: "Comic Neue", "Comic Sans MS", system-ui, sans-serif;
+  --font-accent: "Comic Neue", "Comic Sans MS", system-ui, sans-serif;
+  --font-body: "Comic Neue", "Comic Sans MS", system-ui, sans-serif;
   --night: #070A24;            /* dark sections */
   --night-card: #10143A;
   --night-text: #C2C8EA;
@@ -68,36 +69,106 @@ main { counter-reset: sec; }
 .btn--primary:hover { background: var(--ink); }
 .btn--outline { background: transparent; border-color: currentColor; }
 
-/* ---------- A. Hero: full-bleed brand blue ---------- */
+/* ---------- A. Hero: a classroom. Light wall, green chalkboard holding the headline, phone beside it ---------- */
 .hero {
   position: relative;
+  isolation: isolate;
   background:
-    radial-gradient(60rem 40rem at 85% 10%, rgb(0 145 234 / 0.55), transparent 60%),
-    var(--blue);
-  color: #DCE3FF;
+    linear-gradient(180deg, transparent calc(100% - 56px), #E4E9F1 calc(100% - 56px)), /* skirting strip */
+    #F3F5F9;
+  color: var(--text);
   min-height: calc(100svh - var(--header-h));
   display: grid;
   align-items: center;
 }
-.hero h1 { color: #fff; }
+.hero__copy {
+  position: relative;
+  padding: clamp(1.75rem, 1rem + 2vw, 2.75rem) clamp(1.75rem, 1rem + 3vw, 3.75rem);
+  padding-right: clamp(1.75rem, 1rem + 12vw, 200px); /* room for the pinned QR card and Gappu */
+  border: 12px solid #A8743F;
+  border-radius: 10px;
+  background:
+    radial-gradient(ellipse 40% 30% at 22% 28%, rgb(255 255 255 / 0.07), transparent),
+    radial-gradient(ellipse 45% 35% at 78% 72%, rgb(255 255 255 / 0.05), transparent),
+    linear-gradient(160deg, #2A45D8, #1F36B0);
+  box-shadow: inset 0 0 0 2px rgb(0 0 0 / 0.25), inset 0 0 70px rgb(0 0 0 / 0.35), 0 28px 50px -22px rgb(40 25 10 / 0.5);
+  color: #DCE3FF;
+}
+.hero__copy::before { /* wood grain hint on the frame */
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.18), inset 0 0 0 12px rgb(255 255 255 / 0.06);
+  pointer-events: none;
+}
+.hero__copy::after { /* chalk tray with two pieces of chalk */
+  content: "";
+  position: absolute;
+  left: 6%; right: 6%; bottom: -30px;
+  height: 14px;
+  border-radius: 0 0 6px 6px;
+  background:
+    linear-gradient(#F6F6F1, #F6F6F1) 18% 1px / 36px 6px no-repeat,
+    linear-gradient(#FFC2D1, #FFC2D1) 26% 1px / 26px 6px no-repeat,
+    linear-gradient(#8F5F31, #7A4F27);
+  box-shadow: 0 6px 10px -4px rgb(40 25 10 / 0.4);
+}
+.chalk-doodle {
+  position: absolute;
+  font-family: var(--font-accent);
+  font-style: italic;
+  font-size: clamp(1rem, 0.8rem + 0.6vw, 1.375rem);
+  color: rgb(255 255 255 / 0.35);
+  transform: rotate(-6deg);
+  pointer-events: none;
+}
+.chalk-doodle--sum { right: 215px; top: 7%; }
+.chalk-doodle--sci { right: 70px; top: 47%; transform: rotate(5deg); }
+/* QR card pinned to the board with a strip of tape */
+.hero__copy .qr-card--hero { left: auto; right: 34px; top: 34px; transform: rotate(4deg); }
+.hero__copy .qr-card--hero::before { content: ""; position: absolute; left: 50%; top: -10px; width: 56px; height: 18px; transform: translateX(-50%) rotate(-3deg); background: rgb(255 244 214 / 0.85); box-shadow: 0 1px 2px rgb(0 0 0 / 0.15); }
+/* Gappu standing at the board's bottom-left corner; stats move over to make room */
+.hero__copy .stats { padding-left: 84px; }
+.board__gappu { position: absolute; left: -78px; bottom: -20px; z-index: 3; width: 165px; height: auto; transform: scaleX(-1); /* mirrored so he points at the board */ pointer-events: none; filter: drop-shadow(0 8px 10px rgb(0 0 0 / 0.25)); }
+.hero .phone::before { display: none; } /* no camera island on the hero phone */
+.hero h1 { color: #FAFCF7; text-shadow: 0 0 1px rgb(255 255 255 / 0.4); font-family: "Cabin Sketch", var(--font-display); font-weight: 700; letter-spacing: 0; font-size: clamp(2.5rem, 1rem + 3.6vw, 4.5rem); line-height: 1.05; }
+.hero h1 em { font-family: inherit; font-style: normal; }
+/* Chalk handwriting for everything else on the board; Comic Neue stays everywhere else */
+.hero__copy .eyebrow, .hero__copy p, .hero__copy .link-arrow, .hero__copy .stats dt, .chalk-doodle { font-family: "Patrick Hand", var(--font-body); }
+.hero__copy .hero__lead { font-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem); line-height: 1.5; }
+.hero__copy .eyebrow { font-size: 1.0625rem; letter-spacing: 0.12em; }
+.hero__copy .link-arrow { font-size: 1.1875rem; }
 .hero h1 em { color: #FFD180; }
-.hero .eyebrow { color: #fff; }
-.hero .eyebrow::before { background: #FFD180; }
-.hero__grid { grid-template-columns: 1.25fr 0.75fr; }
-.hero .phone { --phone-w: 244px; }
+.hero .eyebrow { color: #DCE3FF; }
+.hero .eyebrow::before { background: #FFC2D1; }
+.hero__grid { width: min(100% - 2 * var(--gutter), 86rem); padding-left: 40px; /* room for Gappu outside the board */ grid-template-columns: minmax(0, 1fr) 300px; gap: var(--space-5); }
+.hero .phone { --phone-w: 236px; }
 .hero__lead { color: #DCE3FF; }
-.hero .btn--primary { background: #fff; color: var(--ink); }
-.hero .btn--primary:hover { background: #FFD180; color: var(--ink); }
-.hero .btn--outline { color: #fff; border-color: rgb(255 255 255 / 0.5); }
-.hero .btn--outline:hover { border-color: #fff; color: #fff; background: rgb(255 255 255 / 0.1); }
+/* Buttons now sit on the light wall, above the phone */
+.hero__visual .hero__actions { position: relative; z-index: 5; flex-wrap: nowrap; justify-content: center; gap: var(--space-2); margin: 0 0 var(--space-5); }
+.hero__visual .hero__actions .btn { padding-inline: var(--space-4); white-space: nowrap; }
+.hero .btn--primary { background: var(--blue); color: #fff; }
+.hero .btn--primary:hover { background: var(--blue-strong); color: #fff; }
+.hero .btn--outline { color: var(--ink); border-color: rgb(26 35 126 / 0.3); background: #fff; }
+.hero .btn--outline:hover { border-color: var(--ink); color: var(--ink); background: #fff; }
 .hero .link-arrow { color: #fff; }
-.stats { border-top-color: rgb(255 255 255 / 0.25); }
-.stats dd { color: #fff; font-weight: 700; letter-spacing: -0.03em; font-size: 2.25rem; }
+.hero .h-pill { box-shadow: 0 0 0 2px rgb(255 255 255 / 0.75); }
+.stats { border-top: 2px dashed rgb(255 255 255 / 0.25); }
+.stats dd { color: #fff; font-family: "Cabin Sketch", var(--font-display); font-weight: 700; letter-spacing: 0; font-size: 2rem; }
+.hero__copy .stats dt { font-size: 1rem; }
 .stats dt { color: #C9D2FF; }
 .stats__star { color: #FFD180; }
-.hero__disc { background: rgb(255 255 255 / 0.1); box-shadow: 0 0 0 1px rgb(255 255 255 / 0.2), 0 0 0 60px rgb(255 255 255 / 0.04); }
+.hero__disc { background: #E4EAF3; box-shadow: none; }
 .hero__disc::after { display: none; }
-.hero .phone { box-shadow: inset 0 0 0 2px #2A3170, 0 40px 80px -20px rgb(7 10 36 / 0.6); }
+.hero .phone { box-shadow: inset 0 0 0 2px #2A3170, 0 36px 60px -24px rgb(26 35 126 / 0.4); }
+@media (max-width: 1080px) { .hero__copy { padding-right: clamp(1.75rem, 1rem + 3vw, 3.75rem); } .board__gappu { left: -44px; width: 132px; } .hero__grid { padding-left: 0; } }
+@media (max-width: 700px) {
+  .hero__copy { border-width: 8px; padding-bottom: 7.5rem; }
+  .chalk-doodle { display: none; }
+  .board__gappu { width: 106px; left: auto; right: 6px; bottom: -14px; }
+  .hero__copy .stats { padding-left: 0; }
+}
 
 /* Characters set inline in the headline */
 .h-pill {
@@ -173,7 +244,15 @@ main { counter-reset: sec; }
 .fslide { flex: none; display: grid; grid-template-columns: auto 16rem; align-items: center; gap: clamp(1.5rem, 3vw, 2.75rem); scroll-snap-align: start; }
 .fslide__phone { --phone-w: 250px; box-shadow: inset 0 0 0 2px #2A3170, 0 40px 80px -30px rgb(0 0 0 / 0.7); }
 .fslide__phone::before { display: none; } /* plain frame, no camera island */
+/* Slides hold real 540x1098 screenshots: size the screen to them so nothing is cropped */
+.hscroll__track .fslide__phone { aspect-ratio: auto; }
+.hscroll__track .fslide__phone .phone__screen { height: auto; aspect-ratio: 540 / 1098; }
+/* Two screens on one slide (assign via WhatsApp): second phone sits a little lower */
+.fslide__duo { display: flex; align-items: flex-start; gap: 18px; }
+.fslide__duo .fslide__phone + .fslide__phone { margin-top: 40px; }
+.hscroll .fslide__duo .fslide__phone { --phone-w: clamp(160px, (100svh - 400px) * 0.42, 220px); }
 .fslide__card { position: relative; width: 400px; aspect-ratio: 2; border-radius: 26px; overflow: hidden; box-shadow: 0 40px 80px -30px rgb(0 0 0 / 0.7), 0 0 0 8px rgb(255 255 255 / 0.06); }
+.fslide__card > img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .fslide__num { display: block; margin-bottom: var(--space-3); font-family: var(--font-accent); font-style: italic; font-size: 2.25rem; line-height: 1; color: #8FD3FF; }
 .fslide h3 { color: #fff; font-size: clamp(1.5rem, 1rem + 1.2vw, 2.125rem); line-height: 1.05; letter-spacing: -0.02em; }
 .fslide__text p { margin-top: var(--space-3); color: #A9B0D6; }
@@ -197,6 +276,7 @@ main { counter-reset: sec; }
 @media (max-width: 860px) {
   .fslide { grid-template-columns: 1fr; justify-items: center; width: min(82vw, 22rem); text-align: center; }
   .fslide__card { width: 100%; }
+  .hscroll .fslide__duo .fslide__phone { --phone-w: calc((min(82vw, 22rem) - 18px) / 2); }
 }
 
 /* ---------- Gang & Gabo Run: outline word behind ---------- */
@@ -249,14 +329,14 @@ main { counter-reset: sec; }
   grid-template-columns: 64px minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
   gap: var(--space-5);
-  padding: var(--space-6) var(--space-2);
+  padding: var(--space-4) var(--space-2);
   border: 0;
   border-bottom: 1px solid var(--ink);
   border-radius: 0;
   background: transparent;
   transition: background-color 400ms var(--ease), padding 400ms var(--ease);
 }
-.domain h3 { margin: 0; font-size: clamp(1.75rem, 1rem + 2.6vw, 3.5rem); }
+.domain h3 { margin: 0; font-size: clamp(1.5rem, 1rem + 1.8vw, 2.75rem); }
 .domain p { margin: 0; font-size: var(--fs-base); }
 .domain:hover { background: var(--tone-bg); padding-inline: var(--space-6); }
 
@@ -390,7 +470,7 @@ main { counter-reset: sec; }
   }
   @keyframes pill-fill { to { clip-path: inset(0 0 0 0 round var(--radius-pill)); } }
 }
-.hero { padding-top: calc(var(--header-h) + 14px + clamp(2rem, 1rem + 4vw, 4.5rem)); min-height: 100svh; }
+.hero { padding-top: calc(var(--header-h) + 14px + clamp(1.5rem, 1rem + 2vw, 3rem)); min-height: 100svh; }
 @media (max-width: 1080px) {
   .js .nav { /* header's backdrop-filter makes it the containing block: offsets are pill-relative */
     inset: calc(100% + 10px) 0 auto 0;
@@ -421,7 +501,7 @@ main { counter-reset: sec; }
 }
 .qr-card img { width: 96px; height: 96px; border-radius: 12px; flex: none; }
 .qr-card strong { display: block; font-family: var(--font-display); font-size: var(--fs-base); color: var(--ink); letter-spacing: -0.02em; }
-.qr-card--hero { position: absolute; left: -3%; top: 4%; z-index: 4; flex-direction: column; gap: var(--space-2); width: 112px; padding: 10px; text-align: center; font-size: var(--fs-xs); transform: rotate(-4deg); }
+.qr-card--hero { position: absolute; left: -22%; top: 2%; z-index: 4; flex-direction: column; gap: var(--space-2); width: 112px; padding: 10px; text-align: center; font-size: var(--fs-xs); transform: rotate(-4deg); }
 .qr-card--hero img { width: 92px; height: 92px; }
 .qr-card--hero strong { font-size: var(--fs-sm); }
 .qr-card--cta { max-width: 26rem; margin-top: var(--space-6); }
@@ -518,4 +598,13 @@ main { counter-reset: sec; }
 @media (max-width: 420px) {
   .chip--coins, .chip--mission { left: -22%; }
   .chip--streak, .chip--quiz { right: -22%; }
+}
+
+/* Hero buttons: beside the phone on wide screens, above the board once the hero stacks */
+.hero__actions--top { display: none; }
+@media (max-width: 860px) {
+  .hero__actions--top { display: flex; flex-wrap: nowrap; gap: var(--space-2); margin: 0 0 var(--space-4); }
+  .hero__actions--top .btn { flex: 1 1 0; padding-inline: var(--space-3); white-space: nowrap; }
+  .hero .btn--outline { color: var(--ink); border-color: rgb(26 35 126 / 0.3); background: #fff; }
+  .hero__visual .hero__actions { display: none; }
 }

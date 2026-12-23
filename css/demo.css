@@ -55,6 +55,9 @@
 
 .demo__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-6); }
 .demo__note { margin-top: var(--space-4); font-size: var(--fs-sm); color: #AEB9EE; }
+.demo-access { margin-top: var(--space-5); max-width: 34rem; padding: var(--space-4) var(--space-5); border-radius: 18px; background: rgb(255 255 255 / 0.07); border: 1px solid rgb(255 255 255 / 0.14); color: #DCE3FF; }
+.demo-access__title { display: flex; align-items: center; gap: var(--space-2); margin-bottom: var(--space-1); font-weight: 700; color: #fff; }
+.demo-access__title svg { width: 18px; height: 18px; color: #FFD180; fill: currentColor; }
 
 .demo__stage { display: flex; justify-content: center; }
 .demo .phone { --phone-w: 310px; box-shadow: inset 0 0 0 2px #3A438C, 0 40px 80px -30px rgb(0 0 0 / 0.6); }
@@ -81,6 +84,7 @@
   color: #fff;
 }
 .demo-poster__text { margin-top: var(--space-2); font-size: var(--fs-sm); color: #DCE3FF; }
+.demo-poster__btn { position: relative; z-index: 2; margin-top: var(--space-3); }
 .demo-poster__cast { display: flex; align-items: flex-end; justify-content: center; gap: 0; margin-top: auto; }
 .demo-poster__cast img { width: 46%; height: auto; }
 .demo-poster__cast img + img { margin-left: -6%; }

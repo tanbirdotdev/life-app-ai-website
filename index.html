@@ -25,18 +25,18 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=Instrument+Serif:ital@1&family=Roboto:wght@400;500;700;900&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&family=Comic+Neue:ital,wght@0,400;0,700;1,400;1,700&family=Patrick+Hand&family=Roboto:wght@400;500;700;900&display=swap">
 
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/sections.css">
-  <link rel="stylesheet" href="css/demo.css">
-  <link rel="stylesheet" href="css/editorial.css">
-  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/tokens.css?v=28">
+  <link rel="stylesheet" href="css/base.css?v=28">
+  <link rel="stylesheet" href="css/components.css?v=28">
+  <link rel="stylesheet" href="css/sections.css?v=28">
+  <link rel="stylesheet" href="css/demo.css?v=28">
+  <link rel="stylesheet" href="css/editorial.css?v=28">
+  <link rel="stylesheet" href="css/app.css?v=28">
 
   <script>document.documentElement.classList.add('js')</script>
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=28" defer></script>
 
   <script type="application/ld+json">
   {
@@ -79,6 +79,8 @@
       <symbol id="i-maths" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h6M7 4v6M14 7h6M4 17h6M14 14l6 6M20 14l-6 6"/></symbol>
       <symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V8H6a2 2 0 0 1 0-4h12v4M4 6v12a2 2 0 0 0 2 2h14v-4M18 12a2 2 0 0 0 0 4h4v-4z"/></symbol>
       <symbol id="i-cpu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.2-6.1 2.4-.5 4.9-2 5.8-3.9"/></symbol>
+      <symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></symbol>
       <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
       <symbol id="i-school" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M10 21v-5h4v5M12 10h.01"/></symbol>
       <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 12 5a5.5 5.5 0 0 0-10 3.5c0 2.3 1.5 4 3 5.5l7 7z"/></symbol>
@@ -149,18 +151,21 @@
     <!-- ===== A. Hero ===== -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero__grid">
+        <!-- Phones only: the same two buttons, shown above the board -->
+        <div class="hero__actions hero__actions--top">
+          <a class="btn btn--primary store-btn" href="https://play.google.com/store/apps/details?id=com.life.lab" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-play-store"/></svg>
+            <span><small>Free on</small>Google Play</span>
+          </a>
+          <a class="btn btn--outline" href="#explore">Explore Life App</a>
+        </div>
         <div class="hero__copy">
+          <span class="chalk-doodle chalk-doodle--sum" aria-hidden="true">2 + 3 = 5 ✓</span>
+          <span class="chalk-doodle chalk-doodle--sci" aria-hidden="true">H₂O</span>
           <p class="eyebrow">Play • Learn • Earn</p>
           <h1 id="hero-title">Making Learning <img class="h-pill" src="images/illustrations/gappu-3d.webp" width="420" height="456" alt=""> <em>Fun,</em> Interactive <img class="h-pill" src="images/illustrations/bobo-3d.webp" width="420" height="456" alt=""> and Meaningful.</h1>
           <p class="hero__lead">Life App helps children learn through games, creative challenges and real-world projects while empowering teachers to make learning more engaging.</p>
 
-          <div class="hero__actions">
-            <a class="btn btn--primary store-btn" href="https://play.google.com/store/apps/details?id=com.life.lab" rel="noopener">
-              <svg aria-hidden="true"><use href="#i-play-store"/></svg>
-              <span><small>Free on</small>Google Play</span>
-            </a>
-            <a class="btn btn--outline" href="#explore">Explore Life App</a>
-          </div>
           <p class="hero__secondary">
             <a class="link-arrow" href="#for-schools">Bring Life App to your school or organisation <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </p>
@@ -172,9 +177,21 @@
             <div><dt>Reviews</dt><dd>300+</dd></div>
             <div><dt>Play Store rating</dt><dd>4<span class="stats__star" aria-hidden="true">★</span></dd></div>
           </dl>
+          <div class="qr-card qr-card--hero">
+            <img src="images/brand/qr-google-play.svg" width="360" height="360" alt="QR code linking to Life App on Google Play">
+            <p><strong>Scan to download</strong>Free on Google Play</p>
+          </div>
+          <img class="board__gappu" src="images/illustrations/gappu-waving.webp" width="420" height="625" alt="">
         </div>
 
         <div class="hero__visual">
+          <div class="hero__actions">
+            <a class="btn btn--primary store-btn" href="https://play.google.com/store/apps/details?id=com.life.lab" rel="noopener">
+              <svg aria-hidden="true"><use href="#i-play-store"/></svg>
+              <span><small>Free on</small>Google Play</span>
+            </a>
+            <a class="btn btn--outline" href="#explore">Explore Life App</a>
+          </div>
           <div class="hero__disc" aria-hidden="true"></div>
           <div class="phone">
             <div class="phone__screen phone__screen--live">
@@ -224,12 +241,7 @@
               </div>
             </div>
           </div>
-          <div class="qr-card qr-card--hero">
-            <img src="images/brand/qr-google-play.svg" width="360" height="360" alt="QR code linking to Life App on Google Play">
-            <p><strong>Scan to download</strong>Free on Google Play</p>
-          </div>
           <img class="hero__mascot hero__mascot--bobo" src="images/illustrations/bobo-welcoming.webp" width="420" height="617" alt="">
-          <img class="hero__mascot hero__mascot--gappu" src="images/illustrations/gappu-waving.webp" width="420" height="625" alt="">
         </div>
       </div>
     </section>
@@ -316,87 +328,68 @@
           <div class="tabs__panel" role="tabpanel" id="panel-students" aria-labelledby="tab-students">
             <div class="hscroll__track">
               <article class="fslide">
-                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Missions list with sample missions"><div class="scr-bar"><svg><use href="#a-back"/></svg><span></span></div><div class="scr-body"><div class="scr-row"><p class="scr-title">Missions</p><span class="scr-filter">Filter</span></div><p class="scr-sub">Showing missions for <b>All subjects</b></p><div class="scr-search">Search</div>
-<div class="m-card"><img src="images/illustrations/students-diy-project.webp" alt=""><span class="m-card__tag">ASSIGNED</span><p><b>Build a balloon rocket</b><small>Use a straw, string and a balloon to see how air pushes things forward.</small></p></div>
-<div class="m-card"><img src="images/illustrations/science-flask.webp" alt=""><p><b>Colour-changing water</b><small>Mix turmeric water with soap and record what you notice.</small></p></div></div></div></div></div>
-                <div class="fslide__text"><span class="fslide__num">01</span><h3>Missions and challenges</h3><p>Hands-on missions, including DIY activities, that students complete and submit for their teacher to review.</p></div>
+                <div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/student-run-game.webp" width="540" height="1098" alt="Gabo Run: Gappu on a skateboard heading for a maths question gate asking which number is bigger" loading="lazy"></div></div>
+                <div class="fslide__text"><span class="fslide__num">01</span><h3>Gabo Run game</h3><p>A 3D running game starring Gappu and Bobo. Switch lanes to pick the right answer to maths and word questions.</p></div>
               </article>
               <article class="fslide">
-                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " aria-label="Vision video player"><div class="scr-bar scr-bar--dark"><svg><use href="#a-back"/></svg></div>
-<div class="vplayer" data-yt="hAvT1WbjOEE"><img src="https://i.ytimg.com/vi/hAvT1WbjOEE/hqdefault.jpg" alt="" loading="lazy"><button type="button" class="vplayer__btn" aria-label="Play video: Boyle’s Balloon"><svg><use href="#a-play"/></svg></button></div>
-<div class="scr-body"><p class="v-title">BOYLE'S BALLOON - ENGLISH</p><p class="v-desc">This experiment is a graphic demonstration of Boyle's Law</p>
-<div class="v-next"><img src="https://i.ytimg.com/vi/Jty1xy17H5Q/mqdefault.jpg" alt="" loading="lazy"><p><b>STRAW SPRINKLER</b><small>Make this simple sprinkler with a straw &amp; broomstick</small></p></div>
-<span class="scr-btn">Play &amp; Earn</span></div></div></div></div>
-                <div class="fslide__text"><span class="fslide__num">02</span><h3>Vision videos</h3><p>Short learning videos, followed by questions that check what students understood. Press play to try one.</p></div>
+                <div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/student-daily-quiz.webp" width="540" height="1098" alt="Quiz of the Day: question 1 of 5 about the SI unit of speed, with a countdown timer" loading="lazy"></div></div>
+                <div class="fslide__text"><span class="fslide__num">02</span><h3>Quiz of the Day</h3><p>Five quick questions against the clock every day, with coins and points for each right answer.</p></div>
               </article>
               <article class="fslide">
-                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app app--quiz" aria-label="Quiz of the Day question"><div class="scr-blue"><div class="scr-bar scr-bar--clear"><svg><use href="#a-back"/></svg><span class="q-timer"><svg><use href="#a-timer"/></svg>2m 48s</span></div><p class="q-name">Light and Shadows</p>
-<div class="q-sheet"><p class="q-count">Question <b>2</b> / 5</p><span class="q-prog"><i></i></span><p class="q-text">What do you need to make a shadow?</p><p class="q-hint">Choose an option</p><div class="q-opts" role="group" aria-label="Sample quiz answers"><button type="button" class="q-opt" data-correct="1"><span>A</span>A source of light</button><button type="button" class="q-opt" data-correct="0"><span>B</span>A mirror</button><button type="button" class="q-opt" data-correct="0"><span>C</span>Water</button><button type="button" class="q-opt" data-correct="0"><span>D</span>A sound</button></div><p class="q-result" aria-live="polite"></p></div></div></div></div></div>
-                <div class="fslide__text"><span class="fslide__num">03</span><h3>Quiz of the Day</h3><p>Interactive quizzes that make daily practice quick and fun. Go on, pick an answer.</p></div>
+                <div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/student-vision-video.webp" width="540" height="1098" alt="Vision video screen for a grammar lesson, with a Play and Earn button" loading="lazy"></div></div>
+                <div class="fslide__text"><span class="fslide__num">03</span><h3>Vision videos</h3><p>Short learning videos, followed by questions that check what students understood.</p></div>
               </article>
               <article class="fslide">
-                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Reward history with sample coin balance"><div class="scr-bar"><svg><use href="#a-back"/></svg><span></span></div><div class="scr-body"><p class="scr-title">Reward History</p><div class="bal"><p><span><svg class="c-coin"><use href="#a-coin"/></svg>1,250</span><small>Total Coins Earned</small></p><p class="r"><span>980</span><small>Available Coins</small></p></div>
-<div class="chips"><span class="on">All</span><span>Credits</span><span>Debits</span></div><div class="tx tx--cr"><span class="tx__ico"><svg><use href="#a-out"/></svg></span><p><small>17/12/2026, 10:20 AM</small><b>Quiz of the Day</b><em>quiz</em></p><strong>+20<svg class="c-coin"><use href="#a-coin"/></svg></strong></div><div class="tx tx--cr"><span class="tx__ico"><svg><use href="#a-out"/></svg></span><p><small>17/12/2026, 10:27 AM</small><b>Balloon rocket</b><em>mission</em></p><strong>+50<svg class="c-coin"><use href="#a-coin"/></svg></strong></div><div class="tx tx--db"><span class="tx__ico"><svg><use href="#a-out"/></svg></span><p><small>17/12/2026, 10:34 AM</small><b>School bag</b><em>purchased</em></p><strong>-200<svg class="c-coin"><use href="#a-coin"/></svg></strong></div><div class="tx tx--cr"><span class="tx__ico"><svg><use href="#a-out"/></svg></span><p><small>17/12/2026, 10:41 AM</small><b>Boyle’s Balloon</b><em>vision</em></p><strong>+30<svg class="c-coin"><use href="#a-coin"/></svg></strong></div></div></div></div></div>
-                <div class="fslide__text"><span class="fslide__num">04</span><h3>Reward coins</h3><p>Coins for learning, which students can redeem in the in-app shop.</p></div>
+                <div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/student-missions.webp" width="540" height="1098" alt="Missions list with Musical Flute and Types of Chemical Reactions" loading="lazy"></div></div>
+                <div class="fslide__text"><span class="fslide__num">04</span><h3>Missions</h3><p>Hands-on missions that students complete, photograph and submit for their teacher to review.</p></div>
               </article>
               <article class="fslide">
-                <div class="fslide__card"><div class="app app--card" role="img" aria-label="Daily streak card from the home screen, with a sample 7-day streak"><div class="streak">
-                    <div class="streak__info">
-                      <p class="streak__count"><svg><use href="#a-fire"/></svg><b>7</b>/30 Days completed</p>
-                      <p class="streak__msg">Complete today’s activity to keep your streak</p>
-                      <p class="streak__row"><svg class="c-coin"><use href="#a-coin"/></svg> 50 Bonus coin reward</p>
-                      <p class="streak__row"><svg class="c-best"><use href="#a-trophy"/></svg> 12 days best streak</p>
-                      <p class="streak__state">Today’s activity is <b>pending</b></p>
-                    </div>
-                    <div class="streak__grid"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="today"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                  </div></div></div>
-                <div class="fslide__text"><span class="fslide__num">05</span><h3>Daily streaks</h3><p>A little learning every day keeps the streak alive, with bonus coins for keeping it going.</p></div>
+                <div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/student-shop.webp" width="540" height="1098" alt="Products screen in the student shop: a ₹100 voucher that can be redeemed for 10,000 coins" loading="lazy"></div></div>
+                <div class="fslide__text"><span class="fslide__num">05</span><h3>Shop</h3><p>Coins earned from learning can be redeemed for rewards in the in-app shop.</p></div>
               </article>
               <article class="fslide">
-                <div class="phone fslide__phone"><div class="phone__screen"><img src="images/product/game-gabo-run.webp" width="540" height="1169" alt="Gabo Run game screen with Gappu running" loading="lazy"></div></div>
-                <div class="fslide__text"><span class="fslide__num">06</span><h3>Gabo Run game</h3><p>A 3D running game starring Gappu and Bobo, with maths and word questions along the way.</p></div>
+                <div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/student-leaderboard.webp" width="540" height="1098" alt="School leaderboard with a top-three podium and a ranked list (sample names)" loading="lazy"></div></div>
+                <div class="fslide__text"><span class="fslide__num">06</span><h3>Leaderboards</h3><p>See how you rank in your class, your school and across Life App.</p></div>
               </article>
               <article class="fslide">
-                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Leaderboard with sample students"><div class="scr-bar"><svg><use href="#a-back"/></svg><span></span></div><div class="scr-body"><span class="lb-chip">My school · Last 3 months</span><div class="podium"><div class="pod pod--2"><img src="images/app/avatar-3.webp" alt=""><b>Diya</b><span class="pod__score">1,180</span><span class="pod__block">2</span></div><div class="pod pod--1"><img src="images/app/avatar-2.webp" alt=""><b>Kabir</b><span class="pod__score">1,420</span><span class="pod__block">1</span></div><div class="pod pod--3"><img src="images/app/avatar-4.webp" alt=""><b>Meera</b><span class="pod__score">1,050</span><span class="pod__block">3</span></div></div><div class="lpanel"><div class="lmine"><small>My Rank</small><div class="lrow"><img src="images/app/avatar.webp" alt=""><p><b>Aarav</b><small>Class 6 A</small></p><span class="lrow__rank">#4</span><strong>990</strong></div></div><div class="lrow"><img src="images/app/avatar-5.webp" alt=""><p><b>Rohan</b><small>Class 6 A</small></p><span class="lrow__rank">#5</span><strong>940</strong></div><div class="lrow"><img src="images/app/avatar-6.webp" alt=""><p><b>Isha</b><small>Class 6 A</small></p><span class="lrow__rank">#6</span><strong>910</strong></div></div></div></div></div></div>
-                <div class="fslide__text"><span class="fslide__num">07</span><h3>Leaderboards</h3><p>See how you rank in your class, your school and across Life App.</p></div>
+                <div class="fslide__card"><img src="images/screens/student-daily-streak.webp" width="540" height="270" alt="Daily streak card: 1 of 30 days completed, today's activity done" loading="lazy"></div>
+                <div class="fslide__text"><span class="fslide__num">07</span><h3>Daily streaks</h3><p>A little learning every day keeps the streak alive, with bonus coins for keeping it going.</p></div>
               </article>
             </div>
           </div>
           <div class="tabs__panel" role="tabpanel" id="panel-teachers" aria-labelledby="tab-teachers" hidden>
             <div class="hscroll__track">
               <article class="fslide">
-                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Lesson plans list"><div class="scr-bar"><svg><use href="#a-back"/></svg><span></span><span class="scr-filter">Filter</span></div><div class="scr-body"><p class="scr-title">Lessons</p><div class="scr-search">Search</div><p class="scr-sub">Current language: English</p><div class="lesson"><svg><use href="#a-board"/></svg><span>Light: how shadows form</span><svg class="lesson__go"><use href="#a-chev"/></svg></div><div class="lesson"><svg><use href="#a-board"/></svg><span>Fractions with paper strips</span><svg class="lesson__go"><use href="#a-chev"/></svg></div><div class="lesson"><svg><use href="#a-board"/></svg><span>Measuring with non-standard units</span><svg class="lesson__go"><use href="#a-chev"/></svg></div><div class="lesson"><svg><use href="#a-board"/></svg><span>Plants: parts and functions</span><svg class="lesson__go"><use href="#a-chev"/></svg></div><div class="lesson"><svg><use href="#a-board"/></svg><span>Magnets around us</span><svg class="lesson__go"><use href="#a-chev"/></svg></div></div></div></div></div>
-                <div class="fslide__text"><span class="fslide__num">01</span><h3>Learning resources</h3><p>Science and maths demo lesson plans, Concept Cartoons, and Jigyasa and Pragya DIY activities.</p></div>
+                <div class="fslide__duo"><div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/teacher-training.webp" width="540" height="1098" alt="LifeLab Teacher Training Platform listing courses such as Mathematics Pedagogy Certification" loading="lazy"></div></div><div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/teacher-certificate.webp" width="540" height="1098" alt="Life Lab certificate of completion for the STEM Pedagogy Certificate Course (sample name)" loading="lazy"></div></div></div>
+                <div class="fslide__text"><span class="fslide__num">01</span><h3>Teacher training</h3><p>Courses in experiential teaching, with short video lessons in several languages. Finish the modules and the final assessment to earn a Life Lab Teacher Training Certificate.</p></div>
               </article>
               <article class="fslide">
-                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Challenges hub"><div class="scr-bar"><svg><use href="#a-back"/></svg><span></span></div><div class="scr-body"><p class="scr-title">Challenges</p><div class="hubgrid"><div class="hub"><b>Mission</b><small>Hands-on projects</small><img src="images/app/mission.webp" alt=""></div><div class="hub"><b>Vision</b><small>Watch and answer</small><img src="images/app/vision.webp" alt=""></div><div class="hub"><b>Quiz</b><small>Quick checks</small><img src="images/app/quiz.webp" alt=""></div><div class="hub"><b>Concept Cartoon</b><small>Spark discussion</small><img src="images/app/concept-cartoon.webp" alt=""></div></div></div></div></div></div>
-                <div class="fslide__text"><span class="fslide__num">02</span><h3>Project-based learning</h3><p>PBL classroom activities mapped to textbook chapters.</p></div>
+                <div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/teacher-daily-quiz.webp" width="540" height="1098" alt="Teachers’ Quiz of the Day: question 2 of 5 with an answer selected" loading="lazy"></div></div>
+                <div class="fslide__text"><span class="fslide__num">02</span><h3>Quiz of the Day</h3><p>A daily quiz for teachers too, with coins for every right answer.</p></div>
               </article>
               <article class="fslide">
-                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Assign Mission dialog"><div class="scr-bar"><svg><use href="#a-back"/></svg><span>Balloon rocket</span></div><div class="scr-body scr-dim"><div class="m-card"><img src="images/illustrations/students-diy-project.webp" alt=""><p><b>Build a balloon rocket</b><small>Use a straw, string and a balloon.</small></p></div></div>
-<div class="dlg"><p class="dlg__t">Assign Mission<span><svg><use href="#a-close"/></svg></span></p><p class="dlg__s">Choose how you want to send this mission to your students</p>
-<div class="dopt"><span class="dopt__ico"><img src="images/app/logo-tile.webp" alt=""></span><p><b>Assign via Life App</b><small>Send it directly to students inside the app</small></p><svg><use href="#a-chev"/></svg></div>
-<div class="dopt dopt--wa"><span class="dopt__ico"><svg><use href="#a-whatsapp"/></svg></span><p><b>Assign via WhatsApp</b><small>Share the mission with a WhatsApp group</small></p><svg><use href="#a-chev"/></svg></div></div></div></div></div>
-                <div class="fslide__text"><span class="fslide__num">03</span><h3>Assign missions</h3><p>Assign missions and homework to your class, and share them with parents on WhatsApp.</p></div>
+                <div class="fslide__duo"><div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/teacher-assign-dialog.webp" width="540" height="1098" alt="Assign Mission dialog offering Assign via Life App or Assign via WhatsApp" loading="lazy"></div></div><div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/teacher-assign-whatsapp.webp" width="540" height="1098" alt="Assigning the Musical Flute mission to Class 8 A with a due date" loading="lazy"></div></div></div>
+                <div class="fslide__text"><span class="fslide__num">03</span><h3>Assign missions on WhatsApp</h3><p>Pick a mission or vision, choose the class and a due date, then share it with the class’s WhatsApp group, or send it to students inside the app.</p></div>
               </article>
               <article class="fslide">
-                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Review a student submission"><div class="scr-blue"><div class="scr-bar scr-bar--clear"><svg><use href="#a-back"/></svg><span>Review</span></div><div class="rv-head"><b>Build a balloon rocket</b><small>Submitted by Diya</small><small>17 Dec 2026</small></div>
-<div class="q-sheet"><p><b>Task:</b> Build a balloon rocket and test how far it travels.</p><p><b>Student comment:</b> Our rocket went 3 metres!</p><p><b>Student submitted image:</b></p><img class="rv-img" src="images/illustrations/students-diy-project.webp" alt=""><div class="rv-btns"><span class="scr-btn scr-btn--orange">Reject</span><span class="scr-btn">Approve</span></div></div></div></div></div></div>
-                <div class="fslide__text"><span class="fslide__num">04</span><h3>Review student work</h3><p>Approve or reject submissions, keeping every student engaged.</p></div>
+                <div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/teacher-progress-report.webp" width="540" height="1098" alt="Class 8 A progress report showing visions, missions and quizzes completed and coins earned" loading="lazy"></div></div>
+                <div class="fslide__text"><span class="fslide__num">04</span><h3>Class progress reports</h3><p>See what each class has completed, from visions and missions to quizzes and coins, and download the report.</p></div>
               </article>
               <article class="fslide">
-                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Class progress report"><div class="scr-bar"><svg><use href="#a-back"/></svg><span>Report</span></div><div class="rp-head"><p><b>Class 6 A</b> • <span>32 students</span></p><div class="rp-pills"><span>Science</span><span>Select date range</span></div></div><div class="scr-body"><div class="stgrid"><div class="st"><svg><use href="#a-play"/></svg><b>48</b><small>Visions Completed</small></div><div class="st"><svg><use href="#a-check"/></svg><b>36</b><small>Missions Completed</small></div><div class="st"><svg><use href="#a-sparkle"/></svg><b>52</b><small>Quiz set Completed</small></div></div><div class="stgrid stgrid--2"><div class="st"><svg class="c-coin"><use href="#a-coin"/></svg><b>2,140</b><small>Coins Earned</small></div><div class="st"><svg><use href="#a-store"/></svg><b>860</b><small>Coins Redeemed</small></div></div>
-<div class="rp-card"><p class="rp-card__t">Mission Stats <span>72%</span></p><p><span>Assigned</span><b>50</b></p><p><span>Completed</span><b>36</b></p><p><span>Coins earned</span><b>1,800</b></p></div><div class="rv-btns"><span class="scr-btn">View Students</span><span class="scr-btn scr-btn--orange">Download Report</span></div></div></div></div></div>
-                <div class="fslide__text"><span class="fslide__num">05</span><h3>Track progress</h3><p>Class progress reports and downloadable report cards.</p></div>
+                <div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/teacher-shop.webp" width="540" height="1098" alt="Teacher shop: a ₹200 voucher that can be redeemed for 20,000 coins" loading="lazy"></div></div>
+                <div class="fslide__text"><span class="fslide__num">05</span><h3>Shop</h3><p>Teachers earn coins too, and can redeem them for rewards in the in-app shop.</p></div>
               </article>
               <article class="fslide">
-                <div class="phone fslide__phone"><div class="phone__screen phone__screen--live"><div class="app " role="img" aria-label="Teacher training card"><div class="scr-bar"><svg><use href="#a-back"/></svg><span>Training</span></div><div class="scr-body"><div class="tr-card"><span class="tr-badge"><svg><use href="#a-sparkle"/></svg></span><b>Grow Your Teaching Practice</b><i>Self-paced, certified courses in experiential learning.</i><span class="tr-play"><svg><use href="#a-play"/></svg></span></div>
-<div class="course"><small>Life Lab Science Programme</small><b>STEM Pedagogy Certification 1</b><p>Master inquiry-based science teaching with the 5E model and hands-on lab strategies</p><span class="course__bar"><i></i></span><small>6 modules · 75% complete</small></div></div></div></div></div>
-                <div class="fslide__text"><span class="fslide__num">06</span><h3>Teacher training</h3><p>Self-paced, certified courses in experiential learning.</p></div>
+                <div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/teacher-leaderboard.webp" width="540" height="1098" alt="Teacher leaderboard with a top-three podium and ranked list (sample names)" loading="lazy"></div></div>
+                <div class="fslide__text"><span class="fslide__num">06</span><h3>Leaderboards</h3><p>See how you rank among teachers in your school and across Life App.</p></div>
+              </article>
+              <article class="fslide">
+                <div class="phone fslide__phone"><div class="phone__screen"><img src="images/screens/teacher-resources.webp" width="540" height="1098" alt="Essentials screen with PBL textbook mapping, demo lesson plans, DIY activities and concept cartoons" loading="lazy"></div></div>
+                <div class="fslide__text"><span class="fslide__num">07</span><h3>Teacher resources</h3><p>Ready-to-use material: PBL textbook mapping, demo model lesson plans, DIY activities and concept cartoons.</p></div>
               </article>
             </div>
           </div>
-          <p class="container hscroll__note">App screens rebuilt from Life App with sample names and numbers, for illustration.</p>
+          <p class="container hscroll__note">Screens are screenshots from the Life App. Names of students, teachers and schools have been replaced with sample names.</p>
           <span class="hscroll__progress" aria-hidden="true"><i></i></span>
         </div>
       </div>
@@ -470,12 +463,17 @@
             <li>Track your learning journey</li>
           </ol>
           <div class="demo__actions">
+            <a class="btn btn--primary" href="mailto:info@life-app.ai?subject=Demo%20login%20for%20Life%20App&amp;body=Hi%20Life%20App%20team%2C%0A%0AI%E2%80%99d%20like%20demo%20login%20details%20to%20explore%20the%20Life%20App.%0A%0AName%3A%0ASchool%20or%20organisation%3A%0ARole%20(teacher%2C%20parent%2C%20partner%2C%20other)%3A%0A">Request demo access</a>
+            <a class="btn btn--ghost-light" href="explore.html" target="_blank" rel="noopener" data-open-app>Open Life App</a>
             <a class="btn btn--light store-btn" href="https://play.google.com/store/apps/details?id=com.life.lab" rel="noopener">
               <svg aria-hidden="true"><use href="#i-play-store"/></svg>
               <span><small>Get it free on</small>Google Play</span>
             </a>
           </div>
-          <p class="demo__note">An interactive preview is on its way. Until then, the full app is free to download.</p>
+          <div class="demo-access">
+            <p class="demo-access__title"><svg aria-hidden="true"><use href="#i-star"/></svg>Demo login needed</p>
+            <p>The real app opens in its own window and asks you to sign in. Write to the Life App team for a demo login, then use the details they share with you.</p>
+          </div>
         </div>
 
         <div class="demo__stage">
@@ -484,9 +482,9 @@
             <div class="phone__screen" data-demo-slot>
               <div class="demo-poster">
                 <img class="demo-poster__logo" src="images/brand/lifeapp-logo-white.webp" width="192" height="183" alt="" loading="lazy">
-                <span class="badge">Coming soon</span>
-                <p class="demo-poster__title">Interactive preview</p>
-                <p class="demo-poster__text">Try Life App right here in your browser.</p>
+                <span class="badge">Demo login needed</span>
+                <p class="demo-poster__title">Try the real app</p>
+                <a class="btn btn--light demo-poster__btn" href="explore.html" target="_blank" rel="noopener" data-open-app>Open Life App</a>
                 <div class="demo-poster__cast">
                   <img src="images/illustrations/bobo-welcoming.webp" width="420" height="617" alt="" loading="lazy">
                   <img src="images/illustrations/gappu-waving.webp" width="420" height="625" alt="" loading="lazy">
@@ -630,15 +628,40 @@
             <h3>Mathematics</h3>
             <p>Concepts practised through challenges, quizzes and classroom activities.</p>
           </li>
+          <li class="domain domain--ai" data-reveal>
+            <span class="domain__icon"><svg aria-hidden="true"><use href="#i-cpu"/></svg></span>
+            <h3>AI &amp; DA</h3>
+            <p>An early introduction to artificial intelligence and working with data.</p>
+          </li>
+          <li class="domain domain--english" data-reveal>
+            <span class="domain__icon"><svg aria-hidden="true"><use href="#i-book"/></svg></span>
+            <h3>English grammar</h3>
+            <p>Grammar made friendly, from nouns and conjunctions to building good sentences.</p>
+          </li>
+          <li class="domain domain--evs" data-reveal>
+            <span class="domain__icon"><svg aria-hidden="true"><use href="#i-leaf"/></svg></span>
+            <h3>EVS</h3>
+            <p>Environmental studies: plants, animals, water and the world around us.</p>
+          </li>
           <li class="domain domain--finance" data-reveal>
             <span class="domain__icon"><svg aria-hidden="true"><use href="#i-wallet"/></svg></span>
             <h3>Financial literacy</h3>
             <p>Short videos that introduce money and how it’s used every day.</p>
           </li>
-          <li class="domain domain--ai" data-reveal>
-            <span class="domain__icon"><svg aria-hidden="true"><use href="#i-cpu"/></svg></span>
-            <h3>AI and data</h3>
-            <p>An early introduction to artificial intelligence and working with data.</p>
+          <li class="domain domain--gk" data-reveal>
+            <span class="domain__icon"><svg aria-hidden="true"><use href="#i-globe"/></svg></span>
+            <h3>General knowledge</h3>
+            <p>Quizzes on the wider world, from countries and capitals to everyday facts.</p>
+          </li>
+          <li class="domain domain--health" data-reveal>
+            <span class="domain__icon"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>
+            <h3>Health &amp; hygiene</h3>
+            <p>Healthy habits for body and mind, from hygiene to staying active.</p>
+          </li>
+          <li class="domain domain--sel" data-reveal>
+            <span class="domain__icon"><svg aria-hidden="true"><use href="#i-smile"/></svg></span>
+            <h3>SEL</h3>
+            <p>Social and emotional learning: understanding feelings, getting along and making good choices.</p>
           </li>
         </ul>
       </div>
@@ -761,27 +784,33 @@
         <h3 class="team__title">Core team</h3>
         <ul class="team-grid" role="list">
           <li class="member" data-reveal>
-            <img src="images/team/nilangshu.webp" width="200" height="200" alt="Nilangshu" loading="lazy">
-            <h4>Nilangshu</h4>
-            <p>Tech entrepreneur in residence</p>
-            <a class="member__link" href="https://www.linkedin.com/in/nilangshu-chattopadhyay/" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span class="visually-hidden">Nilangshu on LinkedIn</span></a>
-          </li>
-          <li class="member" data-reveal>
             <img src="images/team/vijay.webp" width="200" height="200" alt="Vijay" loading="lazy">
             <h4>Vijay</h4>
             <p>R&amp;D (Content) Head</p>
             <a class="member__link" href="https://www.linkedin.com/in/vijay-kumarm/" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span class="visually-hidden">Vijay on LinkedIn</span></a>
           </li>
           <li class="member" data-reveal>
-            <img src="images/team/reep.webp" width="200" height="200" alt="Reep" loading="lazy">
-            <h4>Reep</h4>
-            <p>AI/ML expert</p>
+            <img src="images/team/nilangshu.webp" width="200" height="200" alt="Nilangshu" loading="lazy">
+            <h4>Nilangshu</h4>
+            <p>Tech entrepreneur in residence</p>
+            <a class="member__link" href="https://www.linkedin.com/in/nilangshu-chattopadhyay/" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span class="visually-hidden">Nilangshu on LinkedIn</span></a>
           </li>
           <li class="member" data-reveal>
-            <img src="images/team/omkar.webp" width="200" height="200" alt="Omkar" loading="lazy">
-            <h4>Omkar</h4>
-            <p>Technology manager</p>
-            <a class="member__link" href="https://www.linkedin.com/in/omkarchoudhury/" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span class="visually-hidden">Omkar on LinkedIn</span></a>
+            <img src="images/team/tanbir.webp" width="200" height="200" alt="Tanbir Raj Hossain" loading="lazy">
+            <h4>Tanbir Raj Hossain</h4>
+            <p>Developer</p>
+            <a class="member__link" href="https://www.linkedin.com/in/tanbir-raj-hossain/" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span class="visually-hidden">Tanbir Raj Hossain on LinkedIn</span></a>
+          </li>
+          <li class="member" data-reveal>
+            <img src="images/team/athul.webp" width="200" height="200" alt="Athul Sabu" loading="lazy">
+            <h4>Athul Sabu</h4>
+            <p>Developer</p>
+            <a class="member__link" href="https://www.linkedin.com/in/itsmeathulsabu/" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span class="visually-hidden">Athul Sabu on LinkedIn</span></a>
+          </li>
+          <li class="member" data-reveal>
+            <img src="images/team/placeholder.svg" width="200" height="200" alt="" loading="lazy"><!-- placeholder: replace with Likha Sanil's photo -->
+            <h4>Likha Sanil</h4>
+            <p>Tester</p>
           </li>
         </ul>
       </div>

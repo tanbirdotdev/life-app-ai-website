@@ -277,6 +277,11 @@
 .domain--maths   { --tone: var(--blue); --tone-bg: #E8ECFF; }
 .domain--finance { --tone: #A34A00; --tone-bg: #FFF0E0; }
 .domain--ai      { --tone: #0069AA; --tone-bg: var(--surface-sky); }
+.domain--english { --tone: #6A3FB5; --tone-bg: #F0EAFB; }
+.domain--evs     { --tone: #2E7D32; --tone-bg: #EAF5E4; }
+.domain--gk      { --tone: #00796B; --tone-bg: #E0F4F1; }
+.domain--health  { --tone: #C2185B; --tone-bg: #FCE8F0; }
+.domain--sel     { --tone: #B26A00; --tone-bg: #FFF4DC; }
 
 /* ---------- H. Impact ---------- */
 .cycle { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-5); counter-reset: cycle; }
@@ -342,7 +347,7 @@
 .about__org .link-arrow { margin-top: var(--space-4); }
 .about__art { width: min(100%, 340px); justify-self: center; }
 .team__title { margin-top: var(--space-8); margin-bottom: var(--space-5); font-size: var(--fs-h3); }
-.team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-5); }
+.team-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--space-5); }
 .member { position: relative; padding: var(--space-6) var(--space-5); border-radius: var(--radius-lg); background: var(--surface); text-align: center; border: 1px solid var(--line); }
 .member img { width: 112px; height: 112px; margin-inline: auto; border-radius: 50%; object-fit: cover; background: var(--surface-sky); }
 .member h4 { margin-top: var(--space-4); font-size: 1.125rem; }
@@ -366,7 +371,7 @@
 @media (max-width: 1000px) {
   .domain-grid, .cycle { grid-template-columns: repeat(2, 1fr); }
   .cycle__step::after { display: none; }
-  .team-grid { grid-template-columns: repeat(2, 1fr); }
+  .team-grid { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 860px) {
   .problem__top, .about__grid, .cta-band__inner { grid-template-columns: 1fr; }
@@ -450,3 +455,5 @@
 @keyframes swipe-right { 0% { opacity: 0; transform: translate(-34px, 10px) scale(1.15); } 22% { opacity: 1; transform: translate(-34px, 0) scale(1); } 32% { transform: translate(-34px, 0) scale(0.9); } 68% { opacity: 1; transform: translate(38px, 0) scale(0.9); } 100% { opacity: 0; transform: translate(46px, 4px) scale(1); } }
 @keyframes swipe-up { 0% { opacity: 0; transform: translate(0, 40px) scale(1.15); } 22% { opacity: 1; transform: translate(0, 30px) scale(1); } 32% { transform: translate(0, 30px) scale(0.9); } 68% { opacity: 1; transform: translate(0, -40px) scale(0.9); } 100% { opacity: 0; transform: translate(0, -48px) scale(1); } }
 @keyframes touch-ripple { 0%, 28% { opacity: 0; transform: scale(0.4); } 36% { opacity: 1; transform: scale(0.8); } 70% { opacity: 0.6; } 100% { opacity: 0; transform: scale(1.6); } }
+
+@media (max-width: 640px) { .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
